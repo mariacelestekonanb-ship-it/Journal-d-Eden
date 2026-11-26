@@ -32,7 +32,7 @@ export const institutions: Institution[] = [
     nom: "Centre national d'études spatiales",
     sigle: "CNES",
     description:
-      "Agence spatiale française, référence sur la loi relative aux opérations spatiales.",
+      "Agence spatiale française. Exerce, pour le compte de l'État, le contrôle technique prévu par la loi relative aux opérations spatiales et tient le registre national des objets spatiaux.",
     url: "https://cnes.fr",
   },
   {

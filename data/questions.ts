@@ -77,7 +77,7 @@ export const questions: QuestionItem[] = [
     categorie: "traites-spatiaux",
     niveau: "Débutant",
     tempsLecture: 4,
-    dateMiseAJour: "2026-05-12",
+    dateMiseAJour: "2026-07-25",
   },
   {
     slug: "responsabilite-collision-satellites",
@@ -153,7 +153,7 @@ export const questions: QuestionItem[] = [
     categorie: "debris-spatiaux",
     niveau: "Intermédiaire",
     tempsLecture: 6,
-    dateMiseAJour: "2026-06-02",
+    dateMiseAJour: "2026-07-25",
   },
   {
     slug: "peut-on-exploiter-lune",
@@ -236,13 +236,13 @@ export const questions: QuestionItem[] = [
     categorie: "exploitation-ressources",
     niveau: "Avancé",
     tempsLecture: 7,
-    dateMiseAJour: "2026-07-08",
+    dateMiseAJour: "2026-07-25",
   },
   {
     slug: "licence-lancement-fusee",
     question: "Faut-il une licence pour lancer une fusée privée ?",
     reponseCourte:
-      "Oui : chaque État de lancement délivre une autorisation nationale conditionnant l'accès à l'espace pour les opérateurs privés.",
+      "Oui : chaque État soumet à une autorisation nationale les opérations spatiales menées depuis son territoire ou par ses ressortissants, y compris par des opérateurs privés.",
     contexte: [
       "Un opérateur privé ne peut pas simplement construire une fusée et la lancer : le droit international impose aux États une responsabilité de principe pour toute activité spatiale menée depuis leur territoire ou sous leur juridiction.",
       "Cette responsabilité descend mécaniquement vers l'opérateur, via un régime national de licence propre à chaque pays.",
@@ -259,7 +259,7 @@ export const questions: QuestionItem[] = [
       { type: "heading", text: "Des régimes nationaux variés" },
       {
         type: "paragraph",
-        text: "Aux États-Unis, la Federal Aviation Administration délivre les licences de lancement et de rentrée atmosphérique. En France, le CNES encadre les opérations sous la loi relative aux opérations spatiales de 2008.",
+        text: "Aux États-Unis, la Federal Aviation Administration délivre les licences de lancement et de rentrée atmosphérique. En France, la loi relative aux opérations spatiales de 2008 soumet le lancement, la maîtrise en orbite et le retour d'un objet spatial à une autorisation délivrée par le ministre chargé de l'espace. Le CNES n'accorde pas cette autorisation : il exerce, pour le compte de l'État, le contrôle de la conformité technique des systèmes et procédures de l'opérateur, et tient le registre d'immatriculation des objets spatiaux.",
       },
       {
         type: "list",
@@ -282,7 +282,7 @@ export const questions: QuestionItem[] = [
     ],
     pointsCles: [
       "Le Traité de l'espace impose aux États d'autoriser et de surveiller les activités spatiales privées.",
-      "Chaque État de lancement a son propre régime de licence (FAA aux États-Unis, CNES en France…).",
+      "Chaque État a son propre régime d'autorisation : la FAA aux États-Unis ; en France, le ministre chargé de l'espace, après contrôle technique du CNES.",
       "La licence couvre la sécurité du lancement, l'assurance et la fin de vie du satellite.",
       "La surveillance étatique se poursuit après le lancement, jusqu'à la fin de la mission.",
     ],
@@ -310,7 +310,7 @@ export const questions: QuestionItem[] = [
     categorie: "new-space",
     niveau: "Débutant",
     tempsLecture: 5,
-    dateMiseAJour: "2026-04-20",
+    dateMiseAJour: "2026-11-26",
   },
   {
     slug: "quest-ce-que-rgpd",
@@ -378,7 +378,7 @@ export const questions: QuestionItem[] = [
     categorie: "protection-donnees",
     niveau: "Débutant",
     tempsLecture: 4,
-    dateMiseAJour: "2026-06-15",
+    dateMiseAJour: "2026-07-25",
   },
   {
     slug: "ia-act-systemes-haut-risque",
@@ -445,7 +445,7 @@ export const questions: QuestionItem[] = [
     categorie: "intelligence-artificielle",
     niveau: "Intermédiaire",
     tempsLecture: 6,
-    dateMiseAJour: "2026-07-20",
+    dateMiseAJour: "2026-07-25",
   },
   {
     slug: "obligation-notification-incident",
@@ -507,7 +507,7 @@ export const questions: QuestionItem[] = [
     categorie: "cybersecurite",
     niveau: "Intermédiaire",
     tempsLecture: 5,
-    dateMiseAJour: "2026-05-30",
+    dateMiseAJour: "2026-07-25",
   },
   {
     slug: "dsa-obligations-plateformes",
@@ -577,7 +577,7 @@ export const questions: QuestionItem[] = [
     categorie: "plateformes-numeriques",
     niveau: "Avancé",
     tempsLecture: 6,
-    dateMiseAJour: "2026-07-01",
+    dateMiseAJour: "2026-07-25",
   },
   {
     slug: "attribution-frequences-satellites",
@@ -645,6 +645,6 @@ export const questions: QuestionItem[] = [
     categorie: "telecommunications",
     niveau: "Intermédiaire",
     tempsLecture: 5,
-    dateMiseAJour: "2026-07-22",
+    dateMiseAJour: "2026-07-25",
   },
 ];
