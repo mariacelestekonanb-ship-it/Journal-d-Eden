@@ -18,7 +18,7 @@ export const questions: QuestionItem[] = [
       },
       {
         type: "paragraph",
-        text: "Ce principe s'inspire directement du régime de la haute mer et de l'Antarctique : certains espaces échappent par nature à toute logique de possession étatique exclusive.",
+        text: "Ce principe rappelle les régimes de la haute mer et de l'Antarctique : certains espaces échappent à toute logique de possession étatique exclusive.",
       },
       {
         type: "callout",
@@ -174,7 +174,7 @@ export const questions: QuestionItem[] = [
       { type: "heading", text: "Les législations nationales comblent le vide" },
       {
         type: "paragraph",
-        text: "Les États-Unis (2015), le Luxembourg (2017), le Japon (2021) et les Émirats arabes unis ont adopté des lois autorisant leurs opérateurs à s'approprier les ressources extraites, sans revendiquer de souveraineté sur le corps céleste.",
+        text: "Les États-Unis (2015), le Luxembourg (2017), les Émirats arabes unis (2019) et le Japon (2021) ont adopté des lois autorisant leurs opérateurs à s'approprier les ressources extraites, sans revendiquer de souveraineté sur le corps céleste.",
       },
       {
         type: "callout",
@@ -265,14 +265,14 @@ export const questions: QuestionItem[] = [
         type: "list",
         items: [
           "Étude de sécurité du lancement et des trajectoires",
-          "Couverture assurantielle obligatoire",
+          "Assurance ou garantie financière obligatoire",
           "Plan de fin de vie du satellite et de limitation des débris",
         ],
       },
       {
         type: "callout",
         tone: "info",
-        text: "Sans autorisation nationale, un lancement resterait juridiquement rattaché à un État qui n'en aurait jamais validé les conditions de sécurité — une situation qu'aucun pays n'autorise en pratique.",
+        text: "Sans autorisation préalable, l'État resterait internationalement responsable d'une activité dont il n'aurait contrôlé ni la sécurité ni la couverture financière : c'est la raison d'être des régimes nationaux d'autorisation.",
       },
       { type: "heading", text: "Un contrôle qui ne s'arrête pas au décollage" },
       {
@@ -384,7 +384,7 @@ export const questions: QuestionItem[] = [
     slug: "ia-act-systemes-haut-risque",
     question: "Qu'est-ce qu'un système d'IA « à haut risque » selon l'AI Act ?",
     reponseCourte:
-      "Un système utilisé dans des domaines sensibles (santé, recrutement, justice...) soumis à des obligations renforcées de conformité et de surveillance.",
+      "Un système utilisé dans des domaines sensibles (recrutement, crédit, éducation, justice…) ou intégré comme composant de sécurité à un produit réglementé (dispositif médical, machine…), soumis à des obligations renforcées de conformité et de surveillance.",
     contexte: [
       "Face à la diversité des usages de l'intelligence artificielle — d'un simple filtre anti-spam à un algorithme de recrutement — l'Union européenne a fait le choix de ne pas tout réglementer de la même façon.",
       "L'AI Act introduit une classification par niveau de risque, où les obligations croissent avec la sensibilité de l'usage.",
@@ -398,7 +398,7 @@ export const questions: QuestionItem[] = [
       { type: "heading", text: "Ce que couvre le « haut risque »" },
       {
         type: "paragraph",
-        text: "Les systèmes à haut risque sont listés en annexe du règlement : recrutement, évaluation de la solvabilité, éducation, santé, justice et certaines infrastructures critiques en font partie.",
+        text: "Les systèmes à haut risque relèvent de deux catégories. L'annexe III liste des usages sensibles : biométrie, infrastructures critiques, éducation, emploi et recrutement, accès aux services essentiels (dont l'évaluation de la solvabilité), répression, migration et administration de la justice. L'annexe I vise les systèmes d'IA qui sont des composants de sécurité de produits déjà réglementés par l'Union, comme les dispositifs médicaux ou les machines.",
       },
       {
         type: "list",
@@ -427,7 +427,7 @@ export const questions: QuestionItem[] = [
     ],
     pointsCles: [
       "L'AI Act classe les systèmes d'IA par niveau de risque, pas par technologie.",
-      "Les systèmes à haut risque couvrent le recrutement, la santé, la justice et d'autres secteurs sensibles.",
+      "Les systèmes à haut risque couvrent des usages sensibles (annexe III : recrutement, crédit, justice…) et des composants de sécurité de produits réglementés (annexe I).",
       "Ils restent autorisés, mais sous conditions strictes de conformité et de supervision humaine.",
       "Les systèmes de l'annexe III doivent être enregistrés dans une base de données européenne avant leur mise sur le marché.",
     ],
@@ -481,6 +481,11 @@ export const questions: QuestionItem[] = [
         tone: "warning",
         text: "Le délai court dès que l'entité a connaissance de l'incident — pas depuis sa survenance réelle, parfois découverte bien plus tard.",
       },
+      {
+        type: "callout",
+        tone: "info",
+        text: "Ces obligations ne s'imposent aux entreprises qu'une fois la directive transposée en droit national. En France, le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité a été adopté par l'Assemblée nationale le 17 novembre 2026, mais n'est pas encore promulgué : d'ici là, le régime issu de NIS 1 (loi du 26 février 2018) continue de s'appliquer.",
+      },
       { type: "heading", text: "Pourquoi un calendrier aussi serré ?" },
       {
         type: "paragraph",
@@ -512,7 +517,7 @@ export const questions: QuestionItem[] = [
     categorie: "cybersecurite",
     niveau: "Intermédiaire",
     tempsLecture: 5,
-    dateMiseAJour: "2026-07-25",
+    dateMiseAJour: "2026-11-27",
   },
   {
     slug: "dsa-obligations-plateformes",

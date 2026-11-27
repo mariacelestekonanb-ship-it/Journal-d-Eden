@@ -175,7 +175,7 @@ export const glossaireTermes: GlossaireTerme[] = [
   {
     terme: "Interopérabilité",
     definition:
-      "Capacité de systèmes ou de services numériques distincts à fonctionner ensemble et à échanger des données, exigée par le DMA pour les principaux services des contrôleurs d'accès.",
+      "Capacité de systèmes ou de services numériques distincts à fonctionner ensemble et à échanger des données, exigée par le DMA notamment pour les services de messagerie (article 7) et certaines fonctionnalités des systèmes d'exploitation (article 6, paragraphe 7) des contrôleurs d'accès.",
     theme: "droit-numerique",
     lettre: "I",
     contenusAssocies: {

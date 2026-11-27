@@ -46,7 +46,7 @@ export const institutions: Institution[] = [
     nom: "Commission européenne",
     sigle: "CE",
     description:
-      "Initiatives législatives de l'UE en matière numérique (DSA, DMA, IA Act…).",
+      "Initiatives législatives de l'UE en matière numérique (DSA, DMA, AI Act…).",
     url: "https://commission.europa.eu",
   },
   {

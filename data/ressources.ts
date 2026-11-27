@@ -39,10 +39,10 @@ export const ressources: Ressource[] = [
     organisme: "Union européenne",
   },
   {
-    titre: "Guide pratique de mise en conformité AI Act",
+    titre: "AI Act — page officielle de la Commission européenne",
     description:
-      "Guide opérationnel destiné aux entreprises pour cartographier leurs systèmes d'IA selon les niveaux de risque du règlement européen.",
-    type: "Guide",
+      "Présentation officielle du règlement (UE) 2024/1689 : approche par les risques, obligations et calendrier d'application.",
+    type: "Publication",
     domaine: "droit-numerique",
     url: "https://digital-strategy.ec.europa.eu/fr/policies/regulatory-framework-ai",
     organisme: "Commission européenne",
