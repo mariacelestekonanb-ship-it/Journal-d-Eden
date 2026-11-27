@@ -116,7 +116,7 @@ export default async function AnalysePage({ params }: AnalysePageProps) {
     headline: item.titre,
     description: item.resume,
     path: `/veille-juridique/${slug}`,
-    datePublished: item.date,
+    datePublished: item.datePublication ?? item.date,
     dateModified: item.dateMiseAJour,
     section: theme?.titre ?? labelDomaine(item.domaine),
   });

@@ -22,16 +22,17 @@ export const veilleItems: VeilleItem[] = [
     categorie: "plateformes-numeriques",
     type: "Décision",
     date: "2026-07-23",
-    dateMiseAJour: "2026-07-23",
+    datePublication: "2026-10-15",
+    dateMiseAJour: "2026-11-27",
     source: "Commission européenne",
     tempsLecture: 6,
     aLaUne: true,
     chronologie: [
       {
-        date: "2024-05-07",
-        titre: "Désignation de Google comme contrôleur d'accès",
+        date: "2023-09-05",
+        titre: "Désignation d'Alphabet comme contrôleur d'accès",
         description:
-          "Google Search et Google Play sont désignés parmi les services de plateforme essentiels soumis au DMA.",
+          "Google Search et Google Play figurent parmi les services de plateforme essentiels désignés (décision annoncée le 6 septembre 2023).",
       },
       {
         date: "2026-07-23",
@@ -119,7 +120,8 @@ export const veilleItems: VeilleItem[] = [
     categorie: "intelligence-artificielle",
     type: "Règlement",
     date: "2026-08-02",
-    dateMiseAJour: "2026-08-02",
+    datePublication: "2026-10-15",
+    dateMiseAJour: "2026-11-27",
     source: "Commission européenne",
     tempsLecture: 6,
     aLaUne: true,
@@ -155,7 +157,7 @@ export const veilleItems: VeilleItem[] = [
     analyse: [
       {
         type: "paragraph",
-        text: "Le calendrier de mise en application de l'AI Act a connu une double actualité cet été : l'entrée en application de la majorité de ses dispositions, et un nouveau report partiel du calendrier initial.",
+        text: "Le calendrier de mise en application de l'AI Act a connu une double actualité cet été : l'entrée en application de la majorité de ses dispositions, et un report partiel du calendrier initial.",
       },
       {
         type: "heading",
@@ -163,7 +165,7 @@ export const veilleItems: VeilleItem[] = [
       },
       {
         type: "paragraph",
-        text: "La majorité des dispositions du règlement est désormais applicable, dont les obligations de transparence de l'article 50 et le régime de sanctions : le Bureau européen de l'IA peut désormais ouvrir des enquêtes et demander l'accès à la documentation technique des fournisseurs.",
+        text: "La majorité des dispositions du règlement est désormais applicable, dont les obligations de transparence de l'article 50 et le régime de sanctions : le Bureau européen de l'IA peut désormais ouvrir des enquêtes et demander l'accès à la documentation technique des fournisseurs de modèles d'IA à usage général.",
       },
       {
         type: "heading",
@@ -177,7 +179,7 @@ export const veilleItems: VeilleItem[] = [
         type: "list",
         items: [
           "2 août 2026 : transparence (art. 50) et sanctions pleinement applicables",
-          "2 décembre 2026 : nouvelles interdictions et obligation de marquage des contenus déjà sur le marché",
+          "2 décembre 2026 : nouvelles interdictions, et obligation de marquage (art. 50, § 2) pour les systèmes d'IA générative mis sur le marché avant le 2 août 2026",
           "2 décembre 2027 : obligations « haut risque » de l'annexe III (reportées)",
         ],
       },
@@ -193,7 +195,7 @@ export const veilleItems: VeilleItem[] = [
         "Les fournisseurs de systèmes à haut risque de l'annexe III gagnent seize mois de délai supplémentaire.",
       ],
       pratique: [
-        "Les fournisseurs de modèles déjà sur le marché doivent préparer le marquage de leurs contenus générés avant le 2 décembre 2026.",
+        "Les fournisseurs de systèmes d'IA générative mis sur le marché avant le 2 août 2026 doivent assurer le marquage de leurs contenus générés au plus tard le 2 décembre 2026.",
       ],
     },
     referencesOfficielles: [
@@ -225,11 +227,16 @@ export const veilleItems: VeilleItem[] = [
     categorie: "cybersecurite",
     type: "Institution",
     date: "2026-07-08",
-    dateMiseAJour: "2026-07-08",
+    datePublication: "2026-10-15",
+    dateMiseAJour: "2026-11-27",
     source: "Commission européenne",
     tempsLecture: 5,
     chronologie: [
-      { date: "2022-12-27", titre: "Adoption de la directive NIS 2" },
+      {
+        date: "2022-12-14",
+        titre: "Adoption de la directive NIS 2",
+        description: "Publiée au Journal officiel de l'UE le 27 décembre 2022.",
+      },
       {
         date: "2024-10-17",
         titre: "Date limite de transposition dans les droits nationaux",
@@ -239,6 +246,13 @@ export const veilleItems: VeilleItem[] = [
         titre: "Saisine de la CJUE contre quatre États membres",
         description:
           "La Commission demande des sanctions financières, forfaitaires et journalières, jusqu'à notification complète de la transposition.",
+      },
+      {
+        date: "2026-11-17",
+        titre:
+          "France : l'Assemblée nationale adopte le projet de loi Résilience",
+        description:
+          "Adoption par 464 voix contre 64, après le Sénat (mars 2025). Une commission mixte paritaire reste possible ; la loi n'est pas encore promulguée.",
       },
     ],
     contexteJuridique: [
@@ -274,7 +288,7 @@ export const veilleItems: VeilleItem[] = [
       },
       {
         type: "paragraph",
-        text: "En France, l'ANSSI a publié dès mars 2026 son référentiel de mesures recommandées (ReCyF) et un portail d'auto-évaluation est déjà disponible pour les entités concernées, en amont même du vote de la loi de transposition.",
+        text: "En France, l'ANSSI a publié le 17 mars 2026, sous forme de document de travail, son Référentiel Cyber France (ReCyF), qui liste les mesures recommandées pour atteindre les objectifs de NIS 2, ainsi qu'un outil de comparaison avec d'autres référentiels. Mise à jour du 27 novembre 2026 : l'Assemblée nationale a adopté le 17 novembre le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (464 voix contre 64), déjà voté par le Sénat en mars 2025. Une commission mixte paritaire reste possible et la loi n'est pas encore promulguée : tant qu'elle n'est pas en vigueur, les nouvelles obligations ne s'appliquent pas aux entreprises françaises.",
       },
     ],
     impact: {
@@ -322,7 +336,8 @@ export const veilleItems: VeilleItem[] = [
     categorie: "protection-donnees",
     type: "Jurisprudence",
     date: "2026-03-19",
-    dateMiseAJour: "2026-03-19",
+    datePublication: "2026-10-15",
+    dateMiseAJour: "2026-11-27",
     source: "Cour de justice de l'Union européenne",
     tempsLecture: 5,
     chronologie: [
@@ -412,7 +427,8 @@ export const veilleItems: VeilleItem[] = [
     domaine: "droit-spatial",
     categorie: "new-space",
     type: "Institution",
-    date: "2026-10-07",
+    date: "2026-11-19",
+    datePublication: "2026-10-15",
     dateMiseAJour: "2026-11-27",
     source: "Parlement européen",
     tempsLecture: 6,
@@ -424,10 +440,11 @@ export const veilleItems: VeilleItem[] = [
       },
       {
         date: "2026-03-03",
-        titre: "Amendements du Parlement européen en commission",
+        titre:
+          "Projet de rapport de la rapporteure Elena Donazzan (commission ITRE)",
       },
       {
-        date: "2026-05-01",
+        date: "2026-05-08",
         titre: "Rapport d'étape du Conseil de l'Union européenne",
         description:
           "Les délégations jugent le texte de compromis de la Présidence en bonne voie, tout en soulignant plusieurs points encore ouverts.",
@@ -544,7 +561,8 @@ export const veilleItems: VeilleItem[] = [
     categorie: "traites-spatiaux",
     type: "Institution",
     date: "2026-06-18",
-    dateMiseAJour: "2026-06-18",
+    datePublication: "2026-10-15",
+    dateMiseAJour: "2026-11-27",
     source: "ONU - UNOOSA",
     tempsLecture: 5,
     chronologie: [
@@ -622,7 +640,8 @@ export const veilleItems: VeilleItem[] = [
     categorie: "traites-spatiaux",
     type: "Institution",
     date: "2026-09-25",
-    dateMiseAJour: "2026-09-25",
+    datePublication: "2026-10-15",
+    dateMiseAJour: "2026-11-27",
     source: "NASA",
     tempsLecture: 4,
     chronologie: [
@@ -737,7 +756,8 @@ export const veilleItems: VeilleItem[] = [
     categorie: "protection-donnees",
     type: "Institution",
     date: "2026-05-18",
-    dateMiseAJour: "2026-05-18",
+    datePublication: "2026-10-15",
+    dateMiseAJour: "2026-11-27",
     source: "CNIL",
     tempsLecture: 4,
     chronologie: [
@@ -797,9 +817,9 @@ export const veilleItems: VeilleItem[] = [
   },
   {
     slug: "recap-juillet-octobre-2026-droit-spatial",
-    titre: "Récap trimestriel : droit spatial, juillet–octobre 2026",
+    titre: "Récap : droit spatial, juin–octobre 2026",
     resume:
-      "Trois mois de droit spatial en un coup d'œil : la 69ᵉ session du COPUOS à Vienne, un projet de réforme à la FAA, l'EU Space Act toujours sans date d'adoption, et les Accords Artemis qui franchissent les 76 signataires.",
+      "Le droit spatial de juin à mi-octobre 2026 en un coup d'œil : la 69ᵉ session du COPUOS à Vienne, un projet de réforme à la FAA, l'EU Space Act alors sans position du Parlement, et les Accords Artemis qui franchissent les 76 signataires.",
     pointsCles: [
       "COPUOS : 69ᵉ session tenue à Vienne du 10 au 18 juin 2026, présidence italienne pour 2026-2027",
       "EU Space Act : toujours en négociation, aucune date d'adoption fixée à ce stade",
@@ -810,17 +830,17 @@ export const veilleItems: VeilleItem[] = [
     categorie: "new-space",
     type: "Institution",
     date: "2026-10-15",
-    dateMiseAJour: "2026-10-15",
+    dateMiseAJour: "2026-11-27",
     source: "Synthèse LexWatch",
     tempsLecture: 8,
     chronologie: [
       {
         date: "2026-03-03",
         titre:
-          "Le Parlement européen amende le projet d'EU Space Act en commission",
+          "Projet de rapport de la rapporteure du Parlement européen (ITRE) sur l'EU Space Act",
       },
       {
-        date: "2026-05-01",
+        date: "2026-05-08",
         titre: "Rapport d'étape du Conseil de l'UE sur l'EU Space Act",
       },
       {
@@ -880,7 +900,7 @@ export const veilleItems: VeilleItem[] = [
       { type: "heading", text: "Débris et durabilité spatiale" },
       {
         type: "paragraph",
-        text: "Un expert de l'Académie de l'air et de l'espace alertait début octobre 2026 : les règles internationales existantes « ne sont pas appliquées » face à la croissance des mégaconstellations, citant la France comme l'un des seuls pays à peu près exemplaires sur la désorbitation.",
+        text: "Les lignes directrices internationales sur la réduction des débris restent non contraignantes, alors que les mégaconstellations se densifient. La France fait figure d'exception : selon le CNES, la réglementation technique prise pour l'application de la loi relative aux opérations spatiales impose depuis 2024 aux satellites français en orbite basse de rentrer dans l'atmosphère au plus tard trois fois la durée de leur mission, dans la limite de 25 ans.",
       },
       {
         type: "callout",
@@ -894,14 +914,14 @@ export const veilleItems: VeilleItem[] = [
       },
       {
         type: "paragraph",
-        text: "L'EU Space Act reste à l'état de proposition : le Parlement européen n'a pas arrêté sa position en première lecture, et un rapport d'étape du Conseil (1ᵉʳ mai 2026) relève des points encore ouverts (cybersécurité, accès au marché, opérateurs de pays tiers). Aucune date d'adoption n'est fixée à ce stade. Le texte de la proposition prévoit toutefois lui-même une entrée en application au 1ᵉʳ janvier 2030 si elle est adoptée — une information relayée par plusieurs cabinets d'avocats spécialisés (Heuking, King & Spalding), qui ne s'accordent pas en revanche sur la date d'adoption elle-même (Baker McKenzie évoque une adoption possible dès 2026).",
+        text: "L'EU Space Act reste à l'état de proposition : le Parlement européen n'a pas arrêté sa position en première lecture, et un rapport d'étape du Conseil (8 mai 2026) relève des points encore ouverts (cybersécurité, accès au marché, opérateurs de pays tiers). Aucune date d'adoption n'est fixée à ce stade. Le texte de la proposition prévoit toutefois lui-même une entrée en application au 1ᵉʳ janvier 2030 si elle est adoptée — une information relayée par plusieurs cabinets d'avocats spécialisés (Heuking, King & Spalding), qui ne s'accordent pas en revanche sur la date d'adoption elle-même (Baker McKenzie évoque une adoption possible dès 2026). Mise à jour du 27 novembre 2026 : la commission ITRE du Parlement européen a adopté son rapport et un mandat de négociation le 19 novembre 2026.",
       },
       {
         type: "list",
         items: [
-          "La GSMA publie en juin 2026 un guide mondial à destination des régulateurs satellites",
-          "États-Unis : SAT Streamlining Act au Sénat (février 2026), pour accélérer les licences FCC",
-          "Japon : réforme de la loi sur les activités spatiales (mars 2026), élargie aux services de réutilisation de lanceurs",
+          "La GSMA publie le 24 juin 2026 un guide à destination des régulateurs (Satellite Regulatory Playbook)",
+          "États-Unis : le SAT Streamlining Act, qui fixe des délais d'instruction des licences FCC, est approuvé par la commission du Commerce du Sénat (12 février 2026)",
+          "Japon : réforme de la loi sur les activités spatiales (projet adopté en Conseil des ministres le 27 mars 2026, loi votée le 11 juin et promulguée le 17 juin 2026), élargie notamment à la réutilisation des lanceurs et au retour depuis l'espace",
         ],
       },
       {
@@ -912,7 +932,7 @@ export const veilleItems: VeilleItem[] = [
       { type: "heading", text: "Exploitation des ressources spatiales" },
       {
         type: "paragraph",
-        text: "Le débat juridique sur l'appropriation des ressources spatiales se poursuit : plusieurs lectures estiment que l'interdiction d'appropriation nationale de l'article II du traité de 1967 ne vise pas les ressources extraites, une lecture que plusieurs États contestent. Le groupe de travail de l'ONU sur ce sujet a publié des versions révisées de ses principes recommandés entre février et avril 2026.",
+        text: "Le débat juridique sur l'appropriation des ressources spatiales se poursuit : plusieurs lectures estiment que l'interdiction d'appropriation nationale de l'article II du traité de 1967 ne vise pas les ressources extraites, une lecture que plusieurs États contestent. Le groupe de travail du Sous-comité juridique du COPUOS sur les ressources spatiales a diffusé de nouveaux projets de principes recommandés (non contraignants) en avril 2026, puis une version consolidée en septembre 2026.",
       },
       {
         type: "paragraph",
@@ -966,12 +986,12 @@ export const veilleItems: VeilleItem[] = [
   },
   {
     slug: "recap-juillet-octobre-2026-droit-numerique",
-    titre: "Récap trimestriel : droit du numérique, juillet–octobre 2026",
+    titre: "Récap : droit du numérique, juillet–octobre 2026",
     resume:
-      "Trois mois de droit du numérique en un coup d'œil : 890 millions d'euros d'amende DMA contre Google, un nouveau report du calendrier de l'AI Act, la saisine de la CJUE sur NIS 2, et le Digital Omnibus toujours en négociation.",
+      "Le droit du numérique de juillet à mi-octobre 2026 en un coup d'œil : 890 millions d'euros d'amende DMA contre Google, un report du calendrier de l'AI Act, la saisine de la CJUE sur NIS 2, et le Digital Omnibus toujours en négociation.",
     pointsCles: [
       "DMA : 890 millions d'euros d'amende infligés à Google le 23 juillet 2026",
-      "AI Act : nouveau report de 16 mois pour les obligations « haut risque », repoussées au 2 décembre 2027",
+      "AI Act : report de 16 mois des obligations « haut risque » de l'annexe III, repoussées au 2 décembre 2027",
       "NIS 2 : la Commission saisit la CJUE contre l'Irlande, l'Espagne, la France et les Pays-Bas",
       "Digital Omnibus : deux propositions distinctes (RGPD/ePrivacy et IA) toujours en négociation",
     ],
@@ -979,7 +999,7 @@ export const veilleItems: VeilleItem[] = [
     categorie: "intelligence-artificielle",
     type: "Institution",
     date: "2026-10-15",
-    dateMiseAJour: "2026-10-15",
+    dateMiseAJour: "2026-11-27",
     source: "Synthèse LexWatch",
     tempsLecture: 8,
     chronologie: [
@@ -990,7 +1010,7 @@ export const veilleItems: VeilleItem[] = [
           "COM(2025) 837 (RGPD, ePrivacy, NIS 2, Data Act) et COM(2025) 836 (AI Act).",
       },
       {
-        date: "2026-02-12",
+        date: "2026-02-10",
         titre: "Avis conjoint de l'EDPB et de l'EDPS sur le Digital Omnibus",
       },
       {
@@ -1067,7 +1087,7 @@ export const veilleItems: VeilleItem[] = [
       },
       {
         type: "paragraph",
-        text: "La Commission a publié le 19 novembre 2025 deux propositions distinctes dites « Digital Omnibus » : l'une modifiant le RGPD, la directive ePrivacy, NIS 2 et le Data Act, l'autre ajustant l'AI Act. Le volet RGPD/ePrivacy reste en négociation — les sources disponibles ne s'accordent pas sur son état exact d'avancement en trilogue. Le Comité européen de la protection des données (EDPB) et le Contrôleur européen de la protection des données (EDPS) ont publié un avis conjoint (12 février 2026) saluant l'objectif de simplification tout en pointant des risques, notamment autour de la redéfinition de la notion de donnée personnelle.",
+        text: "La Commission a publié le 19 novembre 2025 deux propositions distinctes dites « Digital Omnibus » : l'une modifiant le RGPD, la directive ePrivacy, NIS 2 et le Data Act, l'autre ajustant l'AI Act. Le volet RGPD/ePrivacy reste en négociation — les sources disponibles ne s'accordent pas sur son état exact d'avancement en trilogue. Le Comité européen de la protection des données (EDPB) et le Contrôleur européen de la protection des données (EDPS) ont adopté un avis conjoint (10 février 2026, rendu public le lendemain) saluant l'objectif de simplification tout en pointant des risques, notamment autour de la redéfinition de la notion de donnée personnelle.",
       },
       {
         type: "callout",
@@ -1077,7 +1097,7 @@ export const veilleItems: VeilleItem[] = [
       { type: "heading", text: "Cybersécurité (NIS 2)" },
       {
         type: "paragraph",
-        text: "Le 8 juillet 2026, la Commission a saisi la CJUE contre l'Irlande, l'Espagne, la France et les Pays-Bas pour transposition incomplète de NIS 2, avec demande de sanctions financières journalières jusqu'à régularisation. En France, l'ANSSI a publié dès mars 2026 son référentiel de mesures recommandées (ReCyF) et propose déjà un dispositif d'auto-évaluation en ligne, en amont même du vote de la loi de transposition elle-même, toujours en attente.",
+        text: "Le 8 juillet 2026, la Commission a saisi la CJUE contre l'Irlande, l'Espagne, la France et les Pays-Bas pour transposition incomplète de NIS 2, avec demande de sanctions financières journalières jusqu'à régularisation. En France, l'ANSSI a publié dès mars 2026 son référentiel de mesures recommandées (ReCyF) (document de travail). La loi de transposition a été adoptée par l'Assemblée nationale le 17 novembre 2026, mais n'est pas encore promulguée.",
       },
       {
         type: "list",
@@ -1108,8 +1128,8 @@ export const veilleItems: VeilleItem[] = [
         type: "list",
         items: [
           "La Commission a adressé des constats préliminaires d'infraction DSA à Meta et TikTok ; enquêtes en cours",
-          "Une décision sur la désignation d'AWS et de Microsoft Azure comme contrôleurs d'accès au titre du DMA est attendue d'ici fin 2026",
-          "La consultation publique sur le réexamen légal du DMA s'est close le 24 septembre 2026",
+          "Après des constats préliminaires du 25 juin 2026, une décision sur la désignation d'AWS et de Microsoft Azure comme contrôleurs d'accès au titre du DMA est attendue d'ici fin 2026",
+          "Le réexamen du DMA prévu par son article 53 s'appuie sur une consultation publique close le 24 septembre 2025",
         ],
       },
     ],

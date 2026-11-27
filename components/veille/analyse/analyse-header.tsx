@@ -16,7 +16,9 @@ export interface AnalyseHeaderProps {
 
 /** En-tête d'une analyse : catégorie, institution, dates, temps de lecture, titre, résumé et partage. */
 export function AnalyseHeader({ item, url }: AnalyseHeaderProps) {
-  const aEteMiseAJour = item.dateMiseAJour !== item.date;
+  const datePublication = item.datePublication ?? item.date;
+  const actualiteDistincte = datePublication !== item.date;
+  const aEteMiseAJour = item.dateMiseAJour !== datePublication;
 
   return (
     <header>
@@ -35,9 +37,16 @@ export function AnalyseHeader({ item, url }: AnalyseHeaderProps) {
       </Paragraph>
 
       <div className="text-muted-foreground mt-5 flex flex-wrap items-center gap-x-5 gap-y-2 text-xs font-medium">
+        {actualiteDistincte ? (
+          <span className="flex items-center gap-1.5">
+            <CalendarDays className="size-3.5" aria-hidden />
+            Actualité du {formatDate(item.date)}
+          </span>
+        ) : null}
         <span className="flex items-center gap-1.5">
           <CalendarDays className="size-3.5" aria-hidden />
-          Publié le {formatDate(item.date)}
+          {actualiteDistincte ? "Publié sur LexWatch le " : "Publié le "}
+          {formatDate(datePublication)}
         </span>
         {aEteMiseAJour ? (
           <span className="flex items-center gap-1.5">

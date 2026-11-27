@@ -164,8 +164,14 @@ export interface VeilleItem {
   domaine: Domaine;
   categorie: string;
   type: TypeVeille;
-  /** Date de publication initiale de l'analyse. */
+  /** Date de l'actualité analysée (décision, vote, publication officielle…). */
   date: string;
+  /**
+   * Date de publication de l'analyse sur LexWatch, lorsqu'elle diffère de la
+   * date de l'actualité. Affichée séparément pour ne jamais laisser croire
+   * qu'une analyse a été publiée avant d'avoir été rédigée.
+   */
+  datePublication?: string;
   /** Date de dernière mise à jour — distincte de `date` lorsque l'analyse a été révisée. */
   dateMiseAJour: string;
   /** Institution ou organisme source (ex. « Commission européenne », « CNIL »). */
