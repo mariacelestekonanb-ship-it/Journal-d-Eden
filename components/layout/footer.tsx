@@ -3,11 +3,9 @@ import { Mail } from "lucide-react";
 
 import { Section } from "@/components/ui/section";
 import { Paragraph } from "@/components/ui/paragraph";
-import { Tag } from "@/components/ui/tag";
 import { Logo } from "@/components/shared/logo";
 import { footerNav, legalNav, siteConfig } from "@/lib/site-config";
 import type { SocialLink } from "@/lib/admin/types";
-import packageJson from "@/package.json";
 
 interface FooterColumnProps {
   title: string;
@@ -107,9 +105,6 @@ export function Footer({ logoUrl, email, liensSociaux = [] }: FooterProps) {
                 </Link>
               ))}
             </nav>
-            <Tag className="bg-white/5 text-gray-400">
-              v{packageJson.version}
-            </Tag>
           </div>
         </Section>
       </div>

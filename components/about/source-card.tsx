@@ -22,7 +22,7 @@ export function SourceCard({ nom, sigle, description, url }: SourceCardProps) {
           href={url}
           target="_blank"
           rel="noreferrer"
-          aria-label={`Site officiel — ${nom} (nouvel onglet)`}
+          aria-label={`Site officiel de ${nom} (nouvel onglet)`}
           className="hover:bg-secondary hover:text-foreground text-muted-foreground focus-visible:ring-ring flex size-8 shrink-0 items-center justify-center rounded-full transition-colors focus-visible:ring-2 focus-visible:outline-none"
         >
           <ArrowUpRight className="size-4" aria-hidden />

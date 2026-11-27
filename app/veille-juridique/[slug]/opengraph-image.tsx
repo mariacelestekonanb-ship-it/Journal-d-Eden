@@ -64,7 +64,7 @@ export default async function AnalyseOpengraphImage({
           </svg>
         </div>
         <span style={{ fontSize: 28, fontWeight: 700 }}>
-          {siteConfig.name} — Veille juridique
+          {siteConfig.name} · Veille juridique
         </span>
       </div>
 

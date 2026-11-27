@@ -18,8 +18,8 @@ export function AuthorSection() {
           Derrière LexWatch
         </Heading>
         <Paragraph tone="muted" size="lg" className="mt-4">
-          Un projet porté par une seule personne — la transparence sur qui écrit
-          fait partie de la confiance que LexWatch cherche à construire.
+          Un projet porté par une seule personne : savoir qui écrit fait partie
+          de la confiance que LexWatch cherche à construire.
         </Paragraph>
       </Container>
 

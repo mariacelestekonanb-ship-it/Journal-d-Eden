@@ -64,7 +64,7 @@ export default async function FicheOpengraphImage({
           </svg>
         </div>
         <span style={{ fontSize: 28, fontWeight: 700 }}>
-          {siteConfig.name} — Comprendre
+          {siteConfig.name} · Comprendre
         </span>
       </div>
 

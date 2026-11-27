@@ -12,10 +12,10 @@ export const authorConfig = {
   photoUrl: null as string | null,
   role: "Autrice de LexWatch",
   presentation:
-    "Étudiante en droit, passionnée par les zones encore peu balisées du droit — l'espace et le numérique — et convaincue que la rigueur juridique n'exclut pas la clarté.",
+    "Étudiante en Master 2 Droit public, je m'intéresse au droit de l'espace et du numérique, deux domaines où les règles se construisent encore et dont les enjeux dépassent largement le cercle des juristes.",
   parcours: [
-    "Master 2 Droit public — Université Paris-Saclay",
-    "Master 1 Droit public — UVSQ Paris-Saclay",
+    "Master 2 Droit public, Université Paris-Saclay",
+    "Master 1 Droit public, UVSQ Paris-Saclay",
   ],
   centresInteret: [
     "Droit spatial",

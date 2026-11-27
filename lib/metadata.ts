@@ -127,7 +127,7 @@ export function buildGlossaireTermeMetadata(
   const themeLabel = getThemeBySlug(terme.theme)?.titre ?? terme.theme;
 
   return buildMetadata({
-    title: `${terme.terme} — Glossaire`,
+    title: `${terme.terme} : glossaire`,
     description: terme.definition,
     path,
     keywords: [terme.terme, themeLabel],

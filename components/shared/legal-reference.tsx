@@ -57,7 +57,7 @@ export function LegalReference({ reference }: LegalReferenceProps) {
           {reference.titre}
         </p>
         <p className="text-muted-foreground mt-1 text-sm">
-          {reference.citation} — {reference.organisme}
+          {reference.citation}, {reference.organisme}
           {reference.date ? ` · ${formatDate(reference.date)}` : ""}
         </p>
       </div>

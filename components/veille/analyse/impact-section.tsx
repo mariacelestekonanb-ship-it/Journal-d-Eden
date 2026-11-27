@@ -63,7 +63,7 @@ export function ImpactSection({ id, impact }: ImpactSectionProps) {
                     className="text-muted-foreground flex gap-2 text-sm leading-relaxed"
                   >
                     <span aria-hidden className="text-accent">
-                      —
+                      •
                     </span>
                     <span>{point}</span>
                   </li>

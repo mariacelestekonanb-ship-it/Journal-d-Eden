@@ -21,7 +21,7 @@ export const ressources: Ressource[] = [
     organisme: "ESA",
   },
   {
-    titre: "Accords Artemis — Texte intégral et liste des signataires",
+    titre: "Accords Artemis : texte et liste des signataires",
     description:
       "Document de référence détaillant les principes de coopération lunaire portés par la NASA et ses partenaires internationaux.",
     type: "Texte officiel",
@@ -39,7 +39,7 @@ export const ressources: Ressource[] = [
     organisme: "Union européenne",
   },
   {
-    titre: "AI Act — page officielle de la Commission européenne",
+    titre: "AI Act : page officielle de la Commission européenne",
     description:
       "Présentation officielle du règlement (UE) 2024/1689 : approche par les risques, obligations et calendrier d'application.",
     type: "Publication",
@@ -66,7 +66,7 @@ export const ressources: Ressource[] = [
     organisme: "International Institute of Space Law",
   },
   {
-    titre: "Digital Markets Act — Texte consolidé",
+    titre: "Digital Markets Act : texte consolidé",
     description:
       "Règlement (UE) 2022/1925 établissant les obligations applicables aux contrôleurs d'accès du numérique.",
     type: "Texte officiel",

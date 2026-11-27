@@ -22,8 +22,8 @@ export function LatestInsights() {
             Dernières notes de veille
           </Heading>
           <Paragraph tone="muted" size="lg" className="mt-4 max-w-xl">
-            Les évolutions juridiques les plus récentes, décryptées par la
-            rédaction.
+            Les évolutions juridiques les plus récentes, analysées par Bénédicte
+            Konan.
           </Paragraph>
         </div>
         <Button asChild variant="outline">

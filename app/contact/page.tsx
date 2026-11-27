@@ -86,7 +86,7 @@ export default async function ContactPage() {
 
           <Card
             className="p-8"
-            aria-label="Formulaire de contact — bientôt disponible"
+            aria-label="Formulaire de contact, bientôt disponible"
           >
             <form className="space-y-5">
               <div className="grid gap-5 sm:grid-cols-2">

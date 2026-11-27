@@ -22,7 +22,7 @@ const ETAPES: Etape[] = [
     icon: Scale,
     title: "Consultation des textes officiels",
     description:
-      "Traités, règlements, lois et directives sont lus directement à la source, jamais par ouï-dire.",
+      "Les traités, règlements, lois et directives sont consultés dans leur version officielle.",
   },
   {
     icon: Gavel,

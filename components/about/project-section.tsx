@@ -46,8 +46,8 @@ export function ProjectSection() {
           <Paragraph tone="muted" className="mt-4">
             Cette transparence est volontaire. Elle permet d&apos;aborder des
             sujets pointus avec curiosité, sans prétendre à une autorité
-            qu&apos;un seul projet étudiant ne saurait avoir — tout en
-            maintenant une exigence de rigueur sur chaque contenu publié.
+            qu&apos;un seul projet étudiant ne saurait avoir, tout en maintenant
+            une exigence de rigueur sur chaque contenu publié.
           </Paragraph>
           <Paragraph tone="muted" className="mt-4">
             LexWatch évoluera progressivement : de nouvelles fiches, de

@@ -24,7 +24,7 @@ export function PopularQuestions() {
     <Section tone="muted">
       <div className="mx-auto max-w-2xl text-center">
         <Heading as="h2" size="lg">
-          Les questions les plus posées
+          Questions essentielles
         </Heading>
         <Paragraph tone="muted" size="lg" className="mt-4">
           Des réponses claires aux interrogations les plus fréquentes sur le

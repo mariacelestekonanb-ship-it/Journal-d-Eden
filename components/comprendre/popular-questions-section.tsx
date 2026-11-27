@@ -12,7 +12,7 @@ export function PopularQuestionsSection() {
     <Section>
       <div className="mx-auto max-w-2xl text-center">
         <Heading as="h2" size="lg">
-          Questions populaires
+          Questions essentielles
         </Heading>
         <Paragraph tone="muted" size="lg" className="mt-4">
           Les interrogations les plus fréquentes, avec une réponse claire et le

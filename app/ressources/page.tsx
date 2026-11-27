@@ -33,12 +33,12 @@ export default function RessourcesPage() {
       />
       <ContentPageShell
         eyebrow="Ressources"
-        title="Les sources, pas les rumeurs"
-        description="Textes officiels, rapports institutionnels et guides pratiques soigneusement sélectionnés pour aller plus loin sur chaque sujet."
+        title="Textes et sources de référence"
+        description="Textes officiels, rapports institutionnels et publications utiles pour approfondir chaque sujet."
         searchPlaceholder="Rechercher un texte, un organisme…"
         icon={FileText}
         emptyTitle="Les ressources arrivent bientôt"
-        emptyDescription="Cette page listera les textes officiels, rapports et guides pratiques recommandés par la rédaction."
+        emptyDescription="Cette page listera les textes officiels, rapports et guides pratiques sélectionnés pour approfondir chaque sujet."
       />
     </>
   );

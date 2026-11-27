@@ -9,14 +9,12 @@ import { X } from "lucide-react";
 import { SearchInput } from "@/components/search/search-input";
 import { SearchSection } from "@/components/search/search-section";
 import { RecentSearches } from "@/components/search/recent-searches";
-import { PopularSearches } from "@/components/search/popular-searches";
 import { EmptySearchState } from "@/components/search/empty-search-state";
 import { useDebouncedValue } from "@/hooks/use-debounced-value";
 import { useRecentSearches } from "@/hooks/use-recent-searches";
 import { usePrefersReducedMotion } from "@/hooks/use-media-query";
 import {
   searchProvider,
-  RECHERCHES_POPULAIRES,
   type SearchResultItem,
   type SearchResultType,
 } from "@/lib/search";
@@ -226,10 +224,6 @@ export function SearchDialog({ open, onOpenChange }: SearchDialogProps) {
                         onSelect={setQuery}
                         onRemove={removeRecent}
                         onClear={clearRecent}
-                      />
-                      <PopularSearches
-                        items={RECHERCHES_POPULAIRES}
-                        onSelect={setQuery}
                       />
                     </div>
                   ) : showEmptyState ? (

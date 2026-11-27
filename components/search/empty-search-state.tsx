@@ -36,7 +36,7 @@ export function EmptySearchState({ query, onNavigate }: EmptySearchStateProps) {
 
       <div className="mt-6 text-left">
         <p className="text-muted-foreground px-3 text-xs font-medium tracking-wide uppercase">
-          Questions populaires
+          Questions essentielles
         </p>
         <ul className="mt-2 space-y-1">
           {suggestions.map((question) => (

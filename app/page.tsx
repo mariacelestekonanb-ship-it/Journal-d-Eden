@@ -12,14 +12,14 @@ import { siteSettingsStore } from "@/lib/admin/repository";
 
 export const metadata: Metadata = {
   ...buildMetadata({
-    title: `${siteConfig.name} — ${siteConfig.tagline}`,
+    title: `${siteConfig.name} : ${siteConfig.tagline}`,
     description: siteConfig.description,
     path: "/",
   }),
   // La page d'accueil porte le titre complet du site plutôt que le gabarit
   // « Accueil | LexWatch » : `absolute` court-circuite le `title.template`
   // du layout racine pour ce seul cas.
-  title: { absolute: `${siteConfig.name} — ${siteConfig.tagline}` },
+  title: { absolute: `${siteConfig.name} : ${siteConfig.tagline}` },
 };
 
 export default async function HomePage() {

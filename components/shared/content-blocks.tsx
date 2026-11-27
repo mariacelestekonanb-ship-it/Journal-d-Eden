@@ -72,7 +72,7 @@ export function ContentBlocks({ blocks }: ContentBlocksProps) {
                 </Paragraph>
                 {block.source ? (
                   <p className="text-muted-foreground mt-2 text-sm font-medium">
-                    — {block.source}
+                    {block.source}
                   </p>
                 ) : null}
               </div>

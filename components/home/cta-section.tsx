@@ -13,7 +13,7 @@ export function CtaSection() {
 
       <div className="relative mx-auto flex max-w-2xl flex-col items-center text-center">
         <Heading as="h2" size="lg" className="text-white">
-          Commencez votre exploration du droit spatial.
+          Poursuivre la lecture
         </Heading>
         <PrimaryActions className="mt-8 justify-center" />
       </div>

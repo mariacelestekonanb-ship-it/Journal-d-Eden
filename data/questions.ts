@@ -169,7 +169,7 @@ export const questions: QuestionItem[] = [
       { type: "heading", text: "Un silence du Traité de l'espace" },
       {
         type: "paragraph",
-        text: "Le Traité de l'espace interdit l'appropriation nationale des corps célestes, mais ne dit rien du statut des ressources qui en sont extraites — une omission qui alimente le débat depuis un demi-siècle.",
+        text: "Le Traité de l'espace interdit l'appropriation nationale des corps célestes, mais ne précise pas le statut des ressources qui en sont extraites. Ce silence explique que la question reste débattue depuis plus de cinquante ans.",
       },
       { type: "heading", text: "Les législations nationales comblent le vide" },
       {
@@ -196,7 +196,7 @@ export const questions: QuestionItem[] = [
       },
       {
         type: "paragraph",
-        text: "Tant qu'aucun consensus multilatéral n'émerge, la pratique des États précède le droit établi — une situation classique en droit international naissant.",
+        text: "Tant qu'aucun consensus multilatéral ne se dégage, la pratique des États précède la règle établie, ce qui n'est pas inhabituel lorsqu'un domaine du droit international est en formation.",
       },
     ],
     pointsCles: [
@@ -325,7 +325,7 @@ export const questions: QuestionItem[] = [
       { type: "heading", text: "Un règlement directement applicable" },
       {
         type: "paragraph",
-        text: "Contrairement à une directive, un règlement européen s'applique directement dans chaque État membre, sans loi de transposition — ce qui explique l'harmonisation quasi immédiate obtenue en 2018.",
+        text: "Contrairement à une directive, un règlement européen s'applique directement dans chaque État membre, sans loi de transposition. C'est ce qui a permis une harmonisation rapide des règles en 2018.",
       },
       { type: "heading", text: "Un champ d'application extraterritorial" },
       {
@@ -386,7 +386,7 @@ export const questions: QuestionItem[] = [
     reponseCourte:
       "Un système utilisé dans des domaines sensibles (recrutement, crédit, éducation, justice…) ou intégré comme composant de sécurité à un produit réglementé (dispositif médical, machine…), soumis à des obligations renforcées de conformité et de surveillance.",
     contexte: [
-      "Face à la diversité des usages de l'intelligence artificielle — d'un simple filtre anti-spam à un algorithme de recrutement — l'Union européenne a fait le choix de ne pas tout réglementer de la même façon.",
+      "Les usages de l'intelligence artificielle sont très divers, du simple filtre anti-spam à l'algorithme de recrutement. L'Union européenne a donc choisi de ne pas les encadrer tous de la même manière.",
       "L'AI Act introduit une classification par niveau de risque, où les obligations croissent avec la sensibilité de l'usage.",
     ],
     explication: [
@@ -412,7 +412,7 @@ export const questions: QuestionItem[] = [
       {
         type: "callout",
         tone: "info",
-        text: "Un système à haut risque n'est pas interdit — il est encadré. L'interdiction pure ne concerne qu'une poignée d'usages jugés inacceptables (notation sociale, manipulation subliminale…).",
+        text: "Un système à haut risque n'est pas interdit : il est soumis à des conditions. L'interdiction ne vise que quelques usages jugés inacceptables, comme la notation sociale ou la manipulation subliminale.",
       },
       { type: "heading", text: "Une transparence renforcée" },
       {
@@ -440,7 +440,7 @@ export const questions: QuestionItem[] = [
       },
       {
         type: "Site officiel",
-        titre: "AI Act — cadre réglementaire",
+        titre: "AI Act : cadre réglementaire",
         citation: "Ressources officielles",
         organisme: "Commission européenne",
         url: "https://digital-strategy.ec.europa.eu/fr/policies/regulatory-framework-ai",
@@ -479,7 +479,7 @@ export const questions: QuestionItem[] = [
       {
         type: "callout",
         tone: "warning",
-        text: "Le délai court dès que l'entité a connaissance de l'incident — pas depuis sa survenance réelle, parfois découverte bien plus tard.",
+        text: "Le délai court à partir du moment où l'entité a connaissance de l'incident, et non à partir de sa survenance, qui peut être découverte plus tard.",
       },
       {
         type: "callout",
@@ -507,7 +507,7 @@ export const questions: QuestionItem[] = [
       },
       {
         type: "Site officiel",
-        titre: "NIS 2 — mise en œuvre",
+        titre: "NIS 2 : mise en œuvre",
         citation: "Ressources officielles",
         organisme: "ENISA",
         url: "https://www.enisa.europa.eu/",
@@ -555,7 +555,7 @@ export const questions: QuestionItem[] = [
       {
         type: "callout",
         tone: "info",
-        text: "Le DSA ne vise pas à censurer, mais à rendre visibles et contestables les décisions de modération — un principe de redevabilité plutôt que d'interdiction.",
+        text: "Le DSA n'a pas pour objet de déterminer quels contenus sont licites. Il impose surtout aux plateformes de rendre leurs décisions de modération visibles et contestables.",
       },
       { type: "heading", text: "Un mécanisme de signalement accessible" },
       {
@@ -578,7 +578,7 @@ export const questions: QuestionItem[] = [
       },
       {
         type: "Site officiel",
-        titre: "Digital Services Act — texte et ressources",
+        titre: "Digital Services Act : texte et ressources",
         citation: "Ressources officielles",
         organisme: "Commission européenne",
       },
@@ -596,7 +596,7 @@ export const questions: QuestionItem[] = [
     reponseCourte:
       "L'Union internationale des télécommunications coordonne l'attribution des fréquences et des positions orbitales entre États pour prévenir les interférences.",
     contexte: [
-      "Deux satellites de communication utilisant la même fréquence depuis des positions orbitales proches produiraient des interférences rendant leurs signaux inutilisables — un risque que le droit international anticipe depuis les débuts des télécommunications spatiales.",
+      "Deux satellites de communication utilisant la même fréquence depuis des positions orbitales proches produiraient des interférences rendant leurs signaux inutilisables. Le droit international encadre ce risque depuis les débuts des télécommunications spatiales.",
       "L'attribution des fréquences relève ainsi d'une coordination technique internationale, distincte des autorisations nationales de lancement.",
     ],
     explication: [

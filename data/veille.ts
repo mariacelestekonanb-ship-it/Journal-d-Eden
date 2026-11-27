@@ -74,7 +74,7 @@ export const veilleItems: VeilleItem[] = [
       {
         type: "callout",
         tone: "warning",
-        text: "Google dispose de 60 jours pour se conformer à la décision. En cas de manquement persistant au DMA, l'article 30 du règlement permet à la Commission d'infliger une amende allant jusqu'à 10 % du chiffre d'affaires mondial annuel — porté à 20 % en cas de récidive sur la même obligation dans les huit années suivant une précédente décision de non-conformité.",
+        text: "Google dispose de 60 jours pour se conformer à la décision. En cas de manquement persistant au DMA, l'article 30 du règlement permet à la Commission d'infliger une amende allant jusqu'à 10 % du chiffre d'affaires mondial annuel, ce plafond étant porté à 20 % en cas de récidive sur la même obligation dans les huit années suivant une précédente décision de non-conformité.",
       },
     ],
     impact: {
@@ -99,7 +99,7 @@ export const veilleItems: VeilleItem[] = [
       },
       {
         type: "Site officiel",
-        titre: "Digital Markets Act — page officielle",
+        titre: "Digital Markets Act : page officielle",
         organisme: "Commission européenne",
         url: "https://digital-markets-act.ec.europa.eu/index_fr",
       },
@@ -173,7 +173,7 @@ export const veilleItems: VeilleItem[] = [
       },
       {
         type: "paragraph",
-        text: "Adopté le 8 juillet 2026 et entré en vigueur le 27 juillet 2026, le règlement (UE) 2026/1744 reporte au 2 décembre 2027 les obligations applicables aux systèmes à haut risque listés en annexe III (recrutement, scoring de crédit, éducation, biométrie) — un report de seize mois par rapport au calendrier initial.",
+        text: "Adopté le 8 juillet 2026 et entré en vigueur le 27 juillet 2026, le règlement (UE) 2026/1744 reporte au 2 décembre 2027 les obligations applicables aux systèmes à haut risque listés en annexe III (recrutement, scoring de crédit, éducation, biométrie), soit un report de seize mois par rapport au calendrier initial.",
       },
       {
         type: "list",
@@ -201,7 +201,7 @@ export const veilleItems: VeilleItem[] = [
     referencesOfficielles: [
       {
         type: "Site officiel",
-        titre: "AI Act — cadre réglementaire",
+        titre: "AI Act : cadre réglementaire",
         organisme: "Commission européenne",
         url: "https://digital-strategy.ec.europa.eu/fr/policies/regulatory-framework-ai",
       },
@@ -267,7 +267,7 @@ export const veilleItems: VeilleItem[] = [
     analyse: [
       {
         type: "paragraph",
-        text: "Près de deux ans après l'échéance de transposition de la directive NIS 2, la Commission européenne a saisi la Cour de justice de l'Union européenne contre quatre États membres — l'Irlande, l'Espagne, la France et les Pays-Bas — faute d'avoir notifié une transposition complète.",
+        text: "Près de deux ans après l'échéance de transposition de la directive NIS 2, la Commission européenne a saisi la Cour de justice de l'Union européenne contre quatre États membres, l'Irlande, l'Espagne, la France et les Pays-Bas, faute d'avoir notifié une transposition complète.",
       },
       {
         type: "paragraph",
@@ -276,7 +276,7 @@ export const veilleItems: VeilleItem[] = [
       {
         type: "callout",
         tone: "warning",
-        text: "Une directive lie les États, pas directement les entreprises : faute d'effet direct horizontal, les obligations de NIS 2 ne s'imposent aux entités qu'une fois la loi nationale de transposition en vigueur. En attendant, celles-ci restent soumises au régime existant — en France, celui issu de la directive NIS 1 (loi n° 2018-133 du 26 février 2018). C'est l'État retardataire qui s'expose à des sanctions.",
+        text: "Une directive lie les États, pas directement les entreprises : faute d'effet direct horizontal, les obligations de NIS 2 ne s'imposent aux entités qu'une fois la loi nationale de transposition en vigueur. En attendant, celles-ci restent soumises au régime existant, c'est-à-dire, en France, celui issu de la directive NIS 1 (loi n° 2018-133 du 26 février 2018). C'est l'État retardataire qui s'expose à des sanctions.",
       },
       {
         type: "list",
@@ -310,7 +310,7 @@ export const veilleItems: VeilleItem[] = [
       },
       {
         type: "Texte officiel",
-        titre: "Directive (UE) 2022/2555 (NIS 2) — texte consolidé",
+        titre: "Directive (UE) 2022/2555 (NIS 2), texte consolidé",
         organisme: "EUR-Lex",
         url: "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX%3A32022L2555",
       },
@@ -402,13 +402,13 @@ export const veilleItems: VeilleItem[] = [
     referencesOfficielles: [
       {
         type: "Document PDF",
-        titre: "CJUE, aff. C-526/24, 19 mars 2026 — texte de l'arrêt",
+        titre: "CJUE, aff. C-526/24, 19 mars 2026, texte de l'arrêt",
         organisme: "Reproduction Juricaf (texte original : Curia)",
         url: "https://juricaf.org/arret/CJUE-COURDEJUSTICEDELUNIONEUROPEENNE-20260319-C52624",
       },
       {
         type: "Site officiel",
-        titre: "CURIA — Jurisprudence de la Cour",
+        titre: "CURIA : jurisprudence de la Cour",
         organisme: "Cour de justice de l'Union européenne",
         url: "https://curia.europa.eu/",
       },
@@ -490,7 +490,7 @@ export const veilleItems: VeilleItem[] = [
       },
       {
         type: "paragraph",
-        text: "Au Conseil, un rapport d'étape publié en mai 2026 indique que le texte de compromis de la Présidence progresse dans la bonne direction, mais que plusieurs points restent ouverts — notamment les exigences de cybersécurité, l'accès au marché et le traitement des opérateurs de pays tiers.",
+        text: "Au Conseil, un rapport d'étape publié en mai 2026 indique que le texte de compromis de la Présidence progresse dans la bonne direction, mais que plusieurs points restent ouverts, notamment les exigences de cybersécurité, l'accès au marché et le traitement des opérateurs de pays tiers.",
       },
       {
         type: "callout",
@@ -507,7 +507,7 @@ export const veilleItems: VeilleItem[] = [
       },
       {
         type: "paragraph",
-        text: "Sur le fond, le Conseil propose notamment de retirer les organisations internationales du champ d'application du texte — une divergence supplémentaire avec la position initiale de la Commission.",
+        text: "Sur le fond, le Conseil propose notamment de retirer les organisations internationales du champ d'application du texte, ce qui l'éloigne encore de la position initiale de la Commission.",
       },
       {
         type: "heading",
@@ -515,7 +515,7 @@ export const veilleItems: VeilleItem[] = [
       },
       {
         type: "paragraph",
-        text: "Le texte de la proposition initiale de la Commission prévoit lui-même une entrée en application au 1ᵉʳ janvier 2030, avec des périodes transitoires distinctes selon les catégories d'opérateurs — une analyse relayée par plusieurs cabinets d'avocats spécialisés en droit spatial. Cette date figure dans le projet tel que rédigé : elle ne présume en rien de la date, encore inconnue, à laquelle Parlement et Conseil parviendront effectivement à un accord et adopteront le texte.",
+        text: "Le texte de la proposition initiale de la Commission prévoit lui-même une entrée en application au 1ᵉʳ janvier 2030, avec des périodes transitoires distinctes selon les catégories d'opérateurs. Cette lecture est relayée par plusieurs cabinets d'avocats spécialisés en droit spatial. Cette date figure dans le projet tel que rédigé : elle ne présume en rien de la date, encore inconnue, à laquelle Parlement et Conseil parviendront effectivement à un accord et adopteront le texte.",
       },
       {
         type: "callout",
@@ -536,12 +536,13 @@ export const veilleItems: VeilleItem[] = [
       {
         type: "Site officiel",
         titre: "EU Space Act",
-        organisme: "Commission européenne — Défense, Industrie et Espace",
+        organisme:
+          "Commission européenne, DG Industrie de la défense et Espace",
         url: "https://defence-industry-space.ec.europa.eu/eu-space-act_en",
       },
       {
         type: "Site officiel",
-        titre: "EU space law — Legislative Train Schedule",
+        titre: "EU space law (Legislative Train Schedule)",
         organisme: "Parlement européen",
         url: "https://www.europarl.europa.eu/legislative-train/theme-a-europe-fit-for-the-digital-age/file-eu-space-law",
       },
@@ -595,7 +596,7 @@ export const veilleItems: VeilleItem[] = [
       },
       {
         type: "paragraph",
-        text: "Le Comité a élu Teodoro Valente, président de l'Agence spatiale italienne (ASI), à sa présidence pour le mandat 2026-2027 — il succède au Marocain Rafiq Akram. Le COPUOS compte 110 États membres depuis l'admission de six nouveaux membres à l'ouverture de la session, dont la Côte d'Ivoire. Il se réunit chaque année pour traiter de la préservation de l'espace à des fins pacifiques, des débris spatiaux et des questions de droit spatial en général.",
+        text: "Le Comité a élu Teodoro Valente, président de l'Agence spatiale italienne (ASI), à sa présidence pour le mandat 2026-2027. Il succède au Marocain Rafiq Akram. Le COPUOS compte 110 États membres depuis l'admission de six nouveaux membres à l'ouverture de la session, dont la Côte d'Ivoire. Il se réunit chaque année pour traiter de la préservation de l'espace à des fins pacifiques, des débris spatiaux et des questions de droit spatial en général.",
       },
       {
         type: "list",
@@ -693,7 +694,7 @@ export const veilleItems: VeilleItem[] = [
     analyse: [
       {
         type: "paragraph",
-        text: "Le nombre de pays signataires des Accords Artemis a continué de croître tout au long de l'année 2026. En une semaine à peine, quatre nouveaux pays — l'Albanie, la Croatie, la Côte d'Ivoire puis Saint-Marin — ont rejoint le cadre entre le 21 et le 25 septembre 2026, portant le total à 76 signataires.",
+        text: "Le nombre de pays signataires des Accords Artemis a continué de croître tout au long de l'année 2026. En une semaine à peine, quatre nouveaux pays, l'Albanie, la Croatie, la Côte d'Ivoire puis Saint-Marin, ont rejoint le cadre entre le 21 et le 25 septembre 2026, portant le total à 76 signataires.",
       },
       {
         type: "paragraph",
@@ -809,7 +810,7 @@ export const veilleItems: VeilleItem[] = [
     referencesOfficielles: [
       {
         type: "Site officiel",
-        titre: "CNIL — Sanctions et mesures correctrices",
+        titre: "CNIL : sanctions et mesures correctrices",
         organisme: "CNIL",
         url: "https://www.cnil.fr/fr/thematique/cnil/sanctions",
       },
@@ -819,7 +820,7 @@ export const veilleItems: VeilleItem[] = [
     slug: "recap-juillet-octobre-2026-droit-spatial",
     titre: "Récap : droit spatial, juin–octobre 2026",
     resume:
-      "Le droit spatial de juin à mi-octobre 2026 en un coup d'œil : la 69ᵉ session du COPUOS à Vienne, un projet de réforme à la FAA, l'EU Space Act alors sans position du Parlement, et les Accords Artemis qui franchissent les 76 signataires.",
+      "Synthèse des principales évolutions du droit spatial entre juin et mi-octobre 2026 : la 69ᵉ session du COPUOS à Vienne, un projet de réforme à la FAA, l'EU Space Act alors sans position du Parlement, et les Accords Artemis qui franchissent les 76 signataires.",
     pointsCles: [
       "COPUOS : 69ᵉ session tenue à Vienne du 10 au 18 juin 2026, présidence italienne pour 2026-2027",
       "EU Space Act : toujours en négociation, aucune date d'adoption fixée à ce stade",
@@ -914,7 +915,7 @@ export const veilleItems: VeilleItem[] = [
       },
       {
         type: "paragraph",
-        text: "L'EU Space Act reste à l'état de proposition : le Parlement européen n'a pas arrêté sa position en première lecture, et un rapport d'étape du Conseil (8 mai 2026) relève des points encore ouverts (cybersécurité, accès au marché, opérateurs de pays tiers). Aucune date d'adoption n'est fixée à ce stade. Le texte de la proposition prévoit toutefois lui-même une entrée en application au 1ᵉʳ janvier 2030 si elle est adoptée — une information relayée par plusieurs cabinets d'avocats spécialisés (Heuking, King & Spalding), qui ne s'accordent pas en revanche sur la date d'adoption elle-même (Baker McKenzie évoque une adoption possible dès 2026). Mise à jour : la commission ITRE du Parlement européen a adopté son rapport et un mandat de négociation le 19 novembre 2026.",
+        text: "L'EU Space Act reste à l'état de proposition : le Parlement européen n'a pas arrêté sa position en première lecture, et un rapport d'étape du Conseil (8 mai 2026) relève des points encore ouverts (cybersécurité, accès au marché, opérateurs de pays tiers). Aucune date d'adoption n'est fixée à ce stade. Le texte de la proposition prévoit toutefois lui-même une entrée en application au 1ᵉʳ janvier 2030 si elle est adoptée. Cette information est relayée par plusieurs cabinets d'avocats spécialisés (Heuking, King & Spalding), qui ne s'accordent pas en revanche sur la date d'adoption elle-même (Baker McKenzie évoque une adoption possible dès 2026). Mise à jour : la commission ITRE du Parlement européen a adopté son rapport et un mandat de négociation le 19 novembre 2026.",
       },
       {
         type: "list",
@@ -927,7 +928,7 @@ export const veilleItems: VeilleItem[] = [
       {
         type: "callout",
         tone: "info",
-        text: "Le rythme des lancements dépasse la capacité des régulateurs — un constat partagé par plusieurs analyses sectorielles 2026.",
+        text: "Plusieurs analyses sectorielles publiées en 2026 relèvent que le rythme des lancements dépasse la capacité d'instruction des régulateurs.",
       },
       { type: "heading", text: "Exploitation des ressources spatiales" },
       {
@@ -936,7 +937,7 @@ export const veilleItems: VeilleItem[] = [
       },
       {
         type: "paragraph",
-        text: "Les Accords Artemis ont franchi les 76 signataires le 25 septembre 2026, avec Saint-Marin comme dernier État en date, après l'Albanie (21/09), la Croatie (23/09) et la Côte d'Ivoire (24/09) — quatre adhésions en une semaine.",
+        text: "Les Accords Artemis ont franchi les 76 signataires le 25 septembre 2026, avec Saint-Marin comme dernier État en date, après l'Albanie (21/09), la Croatie (23/09) et la Côte d'Ivoire (24/09), soit quatre adhésions en une semaine.",
       },
       {
         type: "callout",
@@ -967,7 +968,8 @@ export const veilleItems: VeilleItem[] = [
       {
         type: "Site officiel",
         titre: "EU Space Act",
-        organisme: "Commission européenne — Défense, Industrie et Espace",
+        organisme:
+          "Commission européenne, DG Industrie de la défense et Espace",
         url: "https://defence-industry-space.ec.europa.eu/eu-space-act_en",
       },
       {
@@ -988,7 +990,7 @@ export const veilleItems: VeilleItem[] = [
     slug: "recap-juillet-octobre-2026-droit-numerique",
     titre: "Récap : droit du numérique, juillet–octobre 2026",
     resume:
-      "Le droit du numérique de juillet à mi-octobre 2026 en un coup d'œil : 890 millions d'euros d'amende DMA contre Google, un report du calendrier de l'AI Act, la saisine de la CJUE sur NIS 2, et le Digital Omnibus toujours en négociation.",
+      "Synthèse des principales évolutions du droit du numérique entre juillet et mi-octobre 2026 : 890 millions d'euros d'amende DMA contre Google, un report du calendrier de l'AI Act, la saisine de la CJUE sur NIS 2, et le Digital Omnibus toujours en négociation.",
     pointsCles: [
       "DMA : 890 millions d'euros d'amende infligés à Google le 23 juillet 2026",
       "AI Act : report de 16 mois des obligations « haut risque » de l'annexe III, repoussées au 2 décembre 2027",
@@ -1087,12 +1089,12 @@ export const veilleItems: VeilleItem[] = [
       },
       {
         type: "paragraph",
-        text: "La Commission a publié le 19 novembre 2025 deux propositions distinctes dites « Digital Omnibus » : l'une modifiant le RGPD, la directive ePrivacy, NIS 2 et le Data Act, l'autre ajustant l'AI Act. Le volet RGPD/ePrivacy reste en négociation — les sources disponibles ne s'accordent pas sur son état exact d'avancement en trilogue. Le Comité européen de la protection des données (EDPB) et le Contrôleur européen de la protection des données (EDPS) ont adopté un avis conjoint (10 février 2026, rendu public le lendemain) saluant l'objectif de simplification tout en pointant des risques, notamment autour de la redéfinition de la notion de donnée personnelle.",
+        text: "La Commission a publié le 19 novembre 2025 deux propositions distinctes dites « Digital Omnibus » : l'une modifiant le RGPD, la directive ePrivacy, NIS 2 et le Data Act, l'autre ajustant l'AI Act. Le volet RGPD/ePrivacy reste en négociation, et les sources disponibles ne s'accordent pas sur son état exact d'avancement en trilogue. Le Comité européen de la protection des données (EDPB) et le Contrôleur européen de la protection des données (EDPS) ont adopté un avis conjoint (10 février 2026, rendu public le lendemain) saluant l'objectif de simplification tout en pointant des risques, notamment autour de la redéfinition de la notion de donnée personnelle.",
       },
       {
         type: "callout",
         tone: "info",
-        text: "Le Digital Omnibus, s'il est adopté en l'état, pourrait redéfinir la notion même de donnée personnelle — un point à surveiller de près.",
+        text: "S'il est adopté en l'état, le Digital Omnibus pourrait modifier la définition même de la donnée personnelle. Ce point mérite une attention particulière.",
       },
       { type: "heading", text: "Cybersécurité (NIS 2)" },
       {
@@ -1171,7 +1173,7 @@ export const veilleItems: VeilleItem[] = [
       },
       {
         type: "Site officiel",
-        titre: "CNIL — Sanctions et mesures correctrices",
+        titre: "CNIL : sanctions et mesures correctrices",
         organisme: "CNIL",
         url: "https://www.cnil.fr/fr/thematique/cnil/sanctions",
       },

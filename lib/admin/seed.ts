@@ -177,7 +177,7 @@ export function seedSiteSettings(): SiteSettings {
       palette: "navy-or",
     },
     hero: {
-      headline: "Le droit spatial et le droit du numérique accessibles à tous.",
+      headline: "Veille et analyses en droit spatial et en droit du numérique.",
       description:
         "Comprendre simplement les règles qui encadrent l'espace et les technologies numériques grâce à des fiches pédagogiques et une veille juridique.",
       ctaPrimaryLabel: "Explorer les fiches",

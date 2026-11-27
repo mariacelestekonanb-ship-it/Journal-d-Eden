@@ -30,7 +30,7 @@ export function DisclaimerBox({ title, items }: DisclaimerBoxProps) {
               key={item}
               className="text-foreground flex gap-2 text-sm leading-relaxed"
             >
-              <span aria-hidden>—</span>
+              <span aria-hidden>•</span>
               <span>{item}</span>
             </li>
           ))}

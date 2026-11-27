@@ -4,7 +4,7 @@ export const siteConfig = {
   name: "LexWatch",
   tagline: "La veille juridique du droit spatial et du numérique",
   description:
-    "LexWatch décrypte le droit spatial et le droit du numérique pour les professionnels, chercheurs et curieux : veille juridique, glossaire, ressources et analyses claires.",
+    "LexWatch décrypte le droit spatial et le droit du numérique à travers des fiches, une veille juridique et un glossaire.",
   url: "https://lexwatch-fr.vercel.app",
   email: "celestebenedictek@gmail.com",
   /** Pas de compte X/Twitter réel à ce jour — laissé vide plutôt que d'afficher un identifiant inventé. */
