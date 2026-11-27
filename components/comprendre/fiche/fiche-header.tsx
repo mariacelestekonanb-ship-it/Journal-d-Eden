@@ -1,10 +1,10 @@
-import { Clock, CalendarDays } from "lucide-react";
+import { Clock } from "lucide-react";
 
 import { Badge } from "@/components/ui/badge";
 import { Heading } from "@/components/ui/heading";
 import { SummaryBox } from "@/components/comprendre/fiche/summary-box";
 import { ShareButtons } from "@/components/shared/share-buttons";
-import { formatDate, labelDomaine } from "@/lib/format";
+import { labelDomaine } from "@/lib/format";
 import type { QuestionItem, Theme } from "@/types";
 
 export interface FicheHeaderProps {
@@ -27,10 +27,6 @@ export function FicheHeader({ question, theme, url }: FicheHeaderProps) {
         <span className="text-muted-foreground flex items-center gap-1 text-xs font-medium">
           <Clock className="size-3.5" aria-hidden />
           {question.tempsLecture} min de lecture
-        </span>
-        <span className="text-muted-foreground flex items-center gap-1 text-xs font-medium">
-          <CalendarDays className="size-3.5" aria-hidden />
-          Mis à jour le {formatDate(question.dateMiseAJour)}
         </span>
       </div>
 

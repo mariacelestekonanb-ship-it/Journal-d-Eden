@@ -288,7 +288,7 @@ export const veilleItems: VeilleItem[] = [
       },
       {
         type: "paragraph",
-        text: "En France, l'ANSSI a publié le 17 mars 2026, sous forme de document de travail, son Référentiel Cyber France (ReCyF), qui liste les mesures recommandées pour atteindre les objectifs de NIS 2, ainsi qu'un outil de comparaison avec d'autres référentiels. Mise à jour du 27 novembre 2026 : l'Assemblée nationale a adopté le 17 novembre le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (464 voix contre 64), déjà voté par le Sénat en mars 2025. Une commission mixte paritaire reste possible et la loi n'est pas encore promulguée : tant qu'elle n'est pas en vigueur, les nouvelles obligations ne s'appliquent pas aux entreprises françaises.",
+        text: "En France, l'ANSSI a publié le 17 mars 2026, sous forme de document de travail, son Référentiel Cyber France (ReCyF), qui liste les mesures recommandées pour atteindre les objectifs de NIS 2, ainsi qu'un outil de comparaison avec d'autres référentiels. Mise à jour : l'Assemblée nationale a adopté le 17 novembre le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (464 voix contre 64), déjà voté par le Sénat en mars 2025. Une commission mixte paritaire reste possible et la loi n'est pas encore promulguée : tant qu'elle n'est pas en vigueur, les nouvelles obligations ne s'appliquent pas aux entreprises françaises.",
       },
     ],
     impact: {
@@ -478,7 +478,7 @@ export const veilleItems: VeilleItem[] = [
       },
       {
         type: "heading",
-        text: "Mise à jour du 27 novembre 2026 : le Parlement arrête son mandat",
+        text: "Mise à jour : le Parlement arrête son mandat",
       },
       {
         type: "paragraph",
@@ -914,7 +914,7 @@ export const veilleItems: VeilleItem[] = [
       },
       {
         type: "paragraph",
-        text: "L'EU Space Act reste à l'état de proposition : le Parlement européen n'a pas arrêté sa position en première lecture, et un rapport d'étape du Conseil (8 mai 2026) relève des points encore ouverts (cybersécurité, accès au marché, opérateurs de pays tiers). Aucune date d'adoption n'est fixée à ce stade. Le texte de la proposition prévoit toutefois lui-même une entrée en application au 1ᵉʳ janvier 2030 si elle est adoptée — une information relayée par plusieurs cabinets d'avocats spécialisés (Heuking, King & Spalding), qui ne s'accordent pas en revanche sur la date d'adoption elle-même (Baker McKenzie évoque une adoption possible dès 2026). Mise à jour du 27 novembre 2026 : la commission ITRE du Parlement européen a adopté son rapport et un mandat de négociation le 19 novembre 2026.",
+        text: "L'EU Space Act reste à l'état de proposition : le Parlement européen n'a pas arrêté sa position en première lecture, et un rapport d'étape du Conseil (8 mai 2026) relève des points encore ouverts (cybersécurité, accès au marché, opérateurs de pays tiers). Aucune date d'adoption n'est fixée à ce stade. Le texte de la proposition prévoit toutefois lui-même une entrée en application au 1ᵉʳ janvier 2030 si elle est adoptée — une information relayée par plusieurs cabinets d'avocats spécialisés (Heuking, King & Spalding), qui ne s'accordent pas en revanche sur la date d'adoption elle-même (Baker McKenzie évoque une adoption possible dès 2026). Mise à jour : la commission ITRE du Parlement européen a adopté son rapport et un mandat de négociation le 19 novembre 2026.",
       },
       {
         type: "list",

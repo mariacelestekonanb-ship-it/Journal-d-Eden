@@ -186,7 +186,6 @@ export default async function AnalysePage({ params }: AnalysePageProps) {
               tocItems={tocItems}
               articleId="analyse-article"
               tempsLecture={item.tempsLecture}
-              dateMiseAJour={item.dateMiseAJour}
               domaine={item.domaine}
               institution={item.source}
             />

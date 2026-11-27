@@ -181,7 +181,6 @@ export default async function FichePage({ params }: FichePageProps) {
               tocItems={tocItems}
               articleId="fiche-article"
               tempsLecture={question.tempsLecture}
-              dateMiseAJour={question.dateMiseAJour}
             />
           </div>
         </div>

@@ -1,4 +1,4 @@
-import { Clock, CalendarDays, CalendarClock } from "lucide-react";
+import { Clock, CalendarDays } from "lucide-react";
 
 import { Heading } from "@/components/ui/heading";
 import { Paragraph } from "@/components/ui/paragraph";
@@ -18,7 +18,6 @@ export interface AnalyseHeaderProps {
 export function AnalyseHeader({ item, url }: AnalyseHeaderProps) {
   const datePublication = item.datePublication ?? item.date;
   const actualiteDistincte = datePublication !== item.date;
-  const aEteMiseAJour = item.dateMiseAJour !== datePublication;
 
   return (
     <header>
@@ -48,12 +47,6 @@ export function AnalyseHeader({ item, url }: AnalyseHeaderProps) {
           {actualiteDistincte ? "Publié sur LexWatch le " : "Publié le "}
           {formatDate(datePublication)}
         </span>
-        {aEteMiseAJour ? (
-          <span className="flex items-center gap-1.5">
-            <CalendarClock className="size-3.5" aria-hidden />
-            Mis à jour le {formatDate(item.dateMiseAJour)}
-          </span>
-        ) : null}
         <span className="flex items-center gap-1.5">
           <Clock className="size-3.5" aria-hidden />
           {item.tempsLecture} min de lecture

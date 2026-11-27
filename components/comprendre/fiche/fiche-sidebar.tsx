@@ -6,20 +6,17 @@ import {
   type TocItem,
 } from "@/components/shared/table-of-contents";
 import { ReadingProgress } from "@/components/shared/reading-progress";
-import { formatDate } from "@/lib/format";
 
 export interface FicheSidebarProps {
   tocItems: TocItem[];
   articleId: string;
   tempsLecture: number;
-  dateMiseAJour: string;
 }
 
 function SidebarContent({
   tocItems,
   articleId,
   tempsLecture,
-  dateMiseAJour,
 }: FicheSidebarProps) {
   return (
     <>
@@ -31,12 +28,6 @@ function SidebarContent({
         <div className="flex items-center justify-between">
           <dt className="text-muted-foreground">Temps estimé</dt>
           <dd className="text-foreground font-medium">{tempsLecture} min</dd>
-        </div>
-        <div className="flex items-center justify-between">
-          <dt className="text-muted-foreground">Dernière mise à jour</dt>
-          <dd className="text-foreground font-medium">
-            {formatDate(dateMiseAJour)}
-          </dd>
         </div>
       </dl>
       <Divider className="my-6" />

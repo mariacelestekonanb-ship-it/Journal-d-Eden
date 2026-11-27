@@ -8,14 +8,12 @@ import {
 import { ReadingProgress } from "@/components/shared/reading-progress";
 import { CategoryBadge } from "@/components/veille/category-badge";
 import { InstitutionCard } from "@/components/veille/analyse/institution-card";
-import { formatDate } from "@/lib/format";
 import type { Domaine } from "@/types";
 
 export interface AnalyseSidebarProps {
   tocItems: TocItem[];
   articleId: string;
   tempsLecture: number;
-  dateMiseAJour: string;
   domaine: Domaine;
   institution: string;
 }
@@ -24,7 +22,6 @@ function SidebarContent({
   tocItems,
   articleId,
   tempsLecture,
-  dateMiseAJour,
   domaine,
   institution,
 }: AnalyseSidebarProps) {
@@ -38,12 +35,6 @@ function SidebarContent({
         <div className="flex items-center justify-between">
           <dt className="text-muted-foreground">Temps estimé</dt>
           <dd className="text-foreground font-medium">{tempsLecture} min</dd>
-        </div>
-        <div className="flex items-center justify-between">
-          <dt className="text-muted-foreground">Dernière mise à jour</dt>
-          <dd className="text-foreground font-medium">
-            {formatDate(dateMiseAJour)}
-          </dd>
         </div>
         <div className="flex items-center justify-between">
           <dt className="text-muted-foreground">Catégorie</dt>

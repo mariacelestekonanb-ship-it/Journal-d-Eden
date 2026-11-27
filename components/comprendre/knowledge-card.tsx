@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { ArrowRight, CalendarDays, Clock } from "lucide-react";
+import { ArrowRight, Clock } from "lucide-react";
 
 import {
   Card,
@@ -10,7 +10,7 @@ import {
 } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
-import { formatDate, labelDomaine, niveauBadgeVariant } from "@/lib/format";
+import { labelDomaine, niveauBadgeVariant } from "@/lib/format";
 import type { QuestionItem } from "@/types";
 
 export interface KnowledgeCardProps {
@@ -45,10 +45,6 @@ export function KnowledgeCard({ item }: KnowledgeCardProps) {
           <span className="flex items-center gap-1">
             <Clock className="size-3.5" aria-hidden />
             {item.tempsLecture} min
-          </span>
-          <span className="flex items-center gap-1">
-            <CalendarDays className="size-3.5" aria-hidden />
-            Mis à jour le {formatDate(item.dateMiseAJour)}
           </span>
         </div>
         <Button asChild variant="outline" size="sm" className="w-full">
