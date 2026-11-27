@@ -23,6 +23,7 @@ const TYPE_STYLE: Record<
   Règlement: { icon: FileText, variant: "navy" },
   Directive: { icon: Compass, variant: "navy" },
   Convention: { icon: Handshake, variant: "navy" },
+  Déclaration: { icon: Handshake, variant: "outline" },
   Décision: { icon: Gavel, variant: "accent" },
   Jurisprudence: { icon: Landmark, variant: "accent" },
   "Site officiel": { icon: ExternalLink, variant: "outline" },

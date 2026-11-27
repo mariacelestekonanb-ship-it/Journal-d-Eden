@@ -13,6 +13,7 @@ const PLURAL_LABELS: Record<TypeReference, string> = {
   Loi: "Lois",
   Règlement: "Règlements",
   Convention: "Conventions",
+  Déclaration: "Déclarations",
   Directive: "Directives",
   Décision: "Décisions",
   Jurisprudence: "Jurisprudence",

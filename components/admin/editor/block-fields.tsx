@@ -22,6 +22,7 @@ const TYPES_REFERENCE: TypeReference[] = [
   "Loi",
   "Règlement",
   "Convention",
+  "Déclaration",
   "Directive",
   "Décision",
   "Jurisprudence",

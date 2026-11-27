@@ -36,6 +36,7 @@ export type TypeReference =
   | "Loi"
   | "Règlement"
   | "Convention"
+  | "Déclaration"
   | "Directive"
   | "Décision"
   | "Jurisprudence"

@@ -23,7 +23,7 @@ export const questions: QuestionItem[] = [
       {
         type: "callout",
         tone: "info",
-        text: "Non-appropriation ne veut pas dire absence de droit : les objets spatiaux restent soumis à la juridiction de l'État qui les a lancés, où qu'ils se trouvent.",
+        text: "Non-appropriation ne veut pas dire absence de droit : les objets spatiaux restent soumis à la juridiction de l'État sur le registre duquel ils sont inscrits, où qu'ils se trouvent.",
       },
       { type: "heading", text: "Un principe qui n'empêche pas la juridiction" },
       {
@@ -34,7 +34,7 @@ export const questions: QuestionItem[] = [
         type: "list",
         items: [
           "Aucun drapeau planté ne vaut titre de propriété",
-          "Un satellite reste soumis au droit de l'État qui l'a lancé",
+          "Un satellite reste soumis à la juridiction de son État d'immatriculation",
           "La Lune et les astéroïdes ne peuvent être revendiqués par un État",
         ],
       },
@@ -46,7 +46,7 @@ export const questions: QuestionItem[] = [
     ],
     pointsCles: [
       "L'espace, la Lune et les corps célestes ne peuvent être revendiqués par aucun État.",
-      "Un objet spatial reste sous la juridiction de son État de lancement, même en orbite.",
+      "Un objet spatial reste sous la juridiction de son État d'immatriculation, même en orbite.",
       "Le débat actuel porte sur l'exploitation des ressources, pas sur le territoire lui-même.",
       "Plusieurs États autorisent déjà leurs opérateurs privés à s'approprier les ressources extraites.",
     ],
@@ -77,7 +77,7 @@ export const questions: QuestionItem[] = [
     categorie: "traites-spatiaux",
     niveau: "Débutant",
     tempsLecture: 4,
-    dateMiseAJour: "2026-07-25",
+    dateMiseAJour: "2026-11-27",
   },
   {
     slug: "responsabilite-collision-satellites",
@@ -102,7 +102,7 @@ export const questions: QuestionItem[] = [
       { type: "heading", text: "En orbite, la faute doit être prouvée" },
       {
         type: "paragraph",
-        text: "Pour un dommage causé en orbite, comme une collision entre deux satellites, la victime doit démontrer une faute de l'État de lancement responsable ou des personnes dont il doit répondre.",
+        text: "Pour un dommage causé en orbite, comme une collision entre deux satellites, l'État demandeur doit démontrer une faute de l'État de lancement responsable ou des personnes dont il doit répondre.",
       },
       {
         type: "paragraph",
@@ -113,7 +113,7 @@ export const questions: QuestionItem[] = [
         items: [
           "Dommage au sol : responsabilité automatique de l'État de lancement",
           "Dommage en orbite : la faute doit être prouvée",
-          "Une seule réclamation formelle a abouti à ce jour (Cosmos 954, 1978)",
+          "Une seule réclamation a été présentée sur le fondement de la Convention (Cosmos 954, 1978), réglée par un accord négocié en 1981",
         ],
       },
       { type: "heading", text: "Un cadre sous tension" },
@@ -125,8 +125,8 @@ export const questions: QuestionItem[] = [
     pointsCles: [
       "Le régime de responsabilité change selon que le dommage survient au sol ou en orbite.",
       "Au sol, l'État de lancement répond automatiquement, sans preuve de faute.",
-      "En orbite, la victime doit démontrer une faute imputable à l'État responsable.",
-      "Une seule réclamation a formellement abouti depuis l'entrée en vigueur du traité.",
+      "En orbite, l'État demandeur doit démontrer une faute imputable à l'État responsable.",
+      "Une seule réclamation a été présentée sur le fondement de la Convention (Cosmos 954), réglée à l'amiable sans décision sur le fond.",
     ],
     references: [
       {
@@ -153,7 +153,7 @@ export const questions: QuestionItem[] = [
     categorie: "debris-spatiaux",
     niveau: "Intermédiaire",
     tempsLecture: 6,
-    dateMiseAJour: "2026-07-25",
+    dateMiseAJour: "2026-11-27",
   },
   {
     slug: "peut-on-exploiter-lune",
@@ -190,7 +190,7 @@ export const questions: QuestionItem[] = [
         type: "list",
         items: [
           "L'Accord sur la Lune (1979) prévoit un régime international, mais reste très peu ratifié",
-          "Les Accords Artemis privilégient une approche bilatérale et volontaire",
+          "Les Accords Artemis privilégient des engagements politiques non contraignants, conclus hors du cadre onusien",
           "Le COPUOS discute d'un cadre multilatéral depuis plusieurs années",
         ],
       },
@@ -200,9 +200,9 @@ export const questions: QuestionItem[] = [
       },
     ],
     pointsCles: [
-      "Le Traité de l'espace interdit l'appropriation des corps célestes, pas celle des ressources extraites.",
+      "Le Traité de l'espace interdit l'appropriation des corps célestes, sans se prononcer expressément sur les ressources extraites.",
       "Plusieurs États autorisent déjà leurs opérateurs privés à s'approprier des ressources spatiales.",
-      "Les Accords Artemis proposent une lecture bilatérale, hors cadre onusien classique.",
+      "Les Accords Artemis proposent une lecture non contraignante, hors du cadre onusien classique.",
       "Un régime multilatéral reste en discussion au sein du COPUOS.",
     ],
     references: [
@@ -219,9 +219,9 @@ export const questions: QuestionItem[] = [
         organisme: "Congrès des États-Unis",
       },
       {
-        type: "Traité",
+        type: "Déclaration",
         titre: "Accords Artemis",
-        citation: "Section 10, 2020",
+        citation: "Section 10, 2020 (engagement politique non contraignant)",
         organisme: "NASA",
         url: "https://www.nasa.gov/artemis-accords/",
       },
@@ -236,7 +236,7 @@ export const questions: QuestionItem[] = [
     categorie: "exploitation-ressources",
     niveau: "Avancé",
     tempsLecture: 7,
-    dateMiseAJour: "2026-07-25",
+    dateMiseAJour: "2026-11-27",
   },
   {
     slug: "licence-lancement-fusee",
@@ -254,7 +254,7 @@ export const questions: QuestionItem[] = [
       },
       {
         type: "paragraph",
-        text: "L'article VI du Traité de l'espace rend les États internationalement responsables des activités spatiales de leurs ressortissants, y compris les entités privées, et leur impose de les autoriser et surveiller en continu.",
+        text: "L'article VI du Traité de l'espace rend les États internationalement responsables des activités spatiales nationales, y compris celles des entités non gouvernementales, et impose que ces activités fassent l'objet d'une autorisation et d'une surveillance continue.",
       },
       { type: "heading", text: "Des régimes nationaux variés" },
       {
@@ -300,23 +300,23 @@ export const questions: QuestionItem[] = [
         organisme: "République française",
       },
       {
-        type: "Règlement",
+        type: "Loi",
         titre: "Commercial Space Launch Act",
-        citation: "51 U.S.C. § 509, 1984 (modifié)",
-        organisme: "Federal Aviation Administration",
+        citation: "51 U.S.C. chapitre 509, 1984 (modifié)",
+        organisme: "Congrès des États-Unis",
       },
     ],
     domaine: "droit-spatial",
     categorie: "new-space",
     niveau: "Débutant",
     tempsLecture: 5,
-    dateMiseAJour: "2026-11-26",
+    dateMiseAJour: "2026-11-27",
   },
   {
     slug: "quest-ce-que-rgpd",
     question: "Qu'est-ce que le RGPD et à qui s'applique-t-il ?",
     reponseCourte:
-      "Le Règlement général sur la protection des données encadre le traitement des données personnelles de toute entité ciblant des résidents européens.",
+      "Le Règlement général sur la protection des données encadre le traitement des données personnelles par les organismes établis dans l'Union, mais aussi par ceux qui ciblent des personnes se trouvant dans l'Union.",
     contexte: [
       "Avant 2018, chaque État membre de l'Union européenne appliquait ses propres règles de protection des données, issues d'une directive de 1995 pensée pour un monde sans smartphones ni réseaux sociaux.",
       "Le RGPD répond à ce décalage en unifiant les règles à l'échelle européenne et en leur donnant une portée qui dépasse les frontières de l'Union.",
@@ -330,12 +330,12 @@ export const questions: QuestionItem[] = [
       { type: "heading", text: "Un champ d'application extraterritorial" },
       {
         type: "paragraph",
-        text: "Le RGPD s'applique à tout responsable de traitement établi dans l'Union, mais aussi à toute entité hors UE qui cible des résidents européens pour leur offrir des biens et services ou suivre leur comportement.",
+        text: "Le RGPD s'applique à tout responsable de traitement établi dans l'Union, mais aussi à toute entité hors UE qui cible des personnes se trouvant dans l'Union pour leur offrir des biens et services ou suivre leur comportement (article 3, paragraphe 2).",
       },
       {
         type: "callout",
         tone: "warning",
-        text: "Une entreprise américaine sans aucun établissement en Europe peut donc être pleinement soumise au RGPD dès lors qu'elle vise des utilisateurs européens.",
+        text: "Une entreprise américaine sans aucun établissement en Europe peut donc être pleinement soumise au RGPD dès lors qu'elle vise des personnes se trouvant dans l'Union.",
       },
       { type: "heading", text: "Les principes clés" },
       {
@@ -349,12 +349,12 @@ export const questions: QuestionItem[] = [
       },
       {
         type: "paragraph",
-        text: "Le non-respect de ces principes expose à des sanctions pouvant atteindre 20 millions d'euros ou 4 % du chiffre d'affaires mondial annuel, ce qui en fait l'un des cadres les plus dissuasifs au monde.",
+        text: "Le non-respect de ces principes expose à des sanctions pouvant atteindre 20 millions d'euros ou 4 % du chiffre d'affaires mondial annuel, le montant le plus élevé étant retenu, ce qui en fait l'un des cadres les plus dissuasifs au monde.",
       },
     ],
     pointsCles: [
       "Le RGPD est un règlement européen directement applicable depuis mai 2018.",
-      "Son champ d'application est extraterritorial : il vise aussi les entreprises non européennes ciblant des résidents de l'UE.",
+      "Son champ d'application est extraterritorial : il vise aussi les entreprises non européennes ciblant des personnes se trouvant dans l'UE.",
       "Il repose sur des principes de licéité, minimisation et limitation de la finalité.",
       "Les sanctions peuvent atteindre 4 % du chiffre d'affaires mondial annuel.",
     ],
@@ -378,7 +378,7 @@ export const questions: QuestionItem[] = [
     categorie: "protection-donnees",
     niveau: "Débutant",
     tempsLecture: 4,
-    dateMiseAJour: "2026-07-25",
+    dateMiseAJour: "2026-11-27",
   },
   {
     slug: "ia-act-systemes-haut-risque",
@@ -417,14 +417,19 @@ export const questions: QuestionItem[] = [
       { type: "heading", text: "Une transparence renforcée" },
       {
         type: "paragraph",
-        text: "Les fournisseurs doivent également enregistrer leur système dans une base de données européenne dédiée, afin de garantir un niveau minimal de transparence pour les autorités et le public.",
+        text: "Les fournisseurs des systèmes listés à l'annexe III doivent également les enregistrer dans une base de données européenne dédiée, afin de garantir un niveau minimal de transparence pour les autorités et le public.",
+      },
+      { type: "heading", text: "Un calendrier repoussé" },
+      {
+        type: "paragraph",
+        text: "Le règlement (UE) 2026/1744 a reporté l'application de ces obligations : elles s'appliqueront le 2 décembre 2027 pour les systèmes de l'annexe III, et le 2 août 2028 pour les systèmes intégrés à des produits relevant de la législation d'harmonisation listée à l'annexe I.",
       },
     ],
     pointsCles: [
       "L'AI Act classe les systèmes d'IA par niveau de risque, pas par technologie.",
       "Les systèmes à haut risque couvrent le recrutement, la santé, la justice et d'autres secteurs sensibles.",
       "Ils restent autorisés, mais sous conditions strictes de conformité et de supervision humaine.",
-      "Un enregistrement dans une base de données européenne est obligatoire avant mise sur le marché.",
+      "Les systèmes de l'annexe III doivent être enregistrés dans une base de données européenne avant leur mise sur le marché.",
     ],
     references: [
       {
@@ -445,7 +450,7 @@ export const questions: QuestionItem[] = [
     categorie: "intelligence-artificielle",
     niveau: "Intermédiaire",
     tempsLecture: 6,
-    dateMiseAJour: "2026-07-25",
+    dateMiseAJour: "2026-11-27",
   },
   {
     slug: "obligation-notification-incident",
@@ -623,14 +628,14 @@ export const questions: QuestionItem[] = [
       "L'UIT coordonne l'attribution des fréquences et positions orbitales entre États.",
       "L'enregistrement passe par l'administration nationale, pas directement par l'opérateur privé.",
       "La coordination vise à prévenir les interférences entre systèmes satellitaires voisins.",
-      "Un accès équitable est garanti aux États sans programme spatial établi.",
+      "La Constitution de l'UIT impose de tenir compte d'un accès équitable, y compris pour les États sans programme spatial établi.",
     ],
     references: [
       {
         type: "Traité",
         titre:
           "Constitution et Convention de l'Union internationale des télécommunications",
-        citation: "Règlement des radiocommunications",
+        citation: "Constitution, art. 44 ; Règlement des radiocommunications",
         organisme: "UIT",
       },
       {
@@ -645,6 +650,6 @@ export const questions: QuestionItem[] = [
     categorie: "telecommunications",
     niveau: "Intermédiaire",
     tempsLecture: 5,
-    dateMiseAJour: "2026-07-25",
+    dateMiseAJour: "2026-11-27",
   },
 ];

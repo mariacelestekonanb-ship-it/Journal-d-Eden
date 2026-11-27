@@ -75,10 +75,6 @@ export const veilleItems: VeilleItem[] = [
         tone: "warning",
         text: "Google dispose de 60 jours pour se conformer à la décision. En cas de manquement persistant au DMA, l'article 30 du règlement permet à la Commission d'infliger une amende allant jusqu'à 10 % du chiffre d'affaires mondial annuel — porté à 20 % en cas de récidive sur la même obligation dans les huit années suivant une précédente décision de non-conformité.",
       },
-      {
-        type: "paragraph",
-        text: "Il s'agit de la sanction la plus lourde infligée à Google au titre du DMA depuis l'entrée en application du règlement.",
-      },
     ],
     impact: {
       juridique: [
@@ -193,7 +189,7 @@ export const veilleItems: VeilleItem[] = [
     ],
     impact: {
       juridique: [
-        "Le calendrier de l'AI Act devient mouvant : un deuxième report en cours d'année impose une veille active sur les prochaines échéances.",
+        "Le calendrier de l'AI Act devient mouvant : ce report, intervenu quelques jours avant l'échéance initiale, impose une veille active sur les prochaines dates.",
         "Les fournisseurs de systèmes à haut risque de l'annexe III gagnent seize mois de délai supplémentaire.",
       ],
       pratique: [
@@ -223,7 +219,7 @@ export const veilleItems: VeilleItem[] = [
     pointsCles: [
       "Quatre États membres renvoyés devant la CJUE le 8 juillet 2026",
       "Sanctions financières journalières demandées jusqu'à régularisation",
-      "Les obligations NIS 2 restent contraignantes depuis octobre 2024, malgré le retard",
+      "Tant que la loi nationale n'est pas adoptée, les entreprises restent soumises au seul régime national existant",
     ],
     domaine: "droit-numerique",
     categorie: "cybersecurite",
@@ -266,14 +262,14 @@ export const veilleItems: VeilleItem[] = [
       {
         type: "callout",
         tone: "warning",
-        text: "Le retard de transposition ne suspend pas les obligations de fond : les exigences de NIS 2 sont contraignantes pour les entités concernées depuis octobre 2024, indépendamment de l'état d'avancement de la loi nationale.",
+        text: "Une directive lie les États, pas directement les entreprises : faute d'effet direct horizontal, les obligations de NIS 2 ne s'imposent aux entités qu'une fois la loi nationale de transposition en vigueur. En attendant, celles-ci restent soumises au régime existant — en France, celui issu de la directive NIS 1 (loi n° 2018-133 du 26 février 2018). C'est l'État retardataire qui s'expose à des sanctions.",
       },
       {
         type: "list",
         items: [
           "Irlande, Espagne, France, Pays-Bas renvoyés devant la CJUE",
           "Demande de sanctions forfaitaires et journalières",
-          "Obligations de fond déjà contraignantes depuis octobre 2024",
+          "Entreprises soumises au seul régime national existant tant que la transposition n'est pas faite",
         ],
       },
       {
@@ -283,8 +279,8 @@ export const veilleItems: VeilleItem[] = [
     ],
     impact: {
       juridique: [
-        "Les entités françaises, irlandaises, espagnoles et néerlandaises restent soumises aux obligations NIS 2 malgré l'absence de loi de transposition complète.",
-        "Une sanction financière contre l'État ne protège pas les entités d'un contrôle fondé directement sur la directive.",
+        "Dans les quatre États concernés, les entités visées par NIS 2 ne sont pas encore soumises à ses obligations : elles le seront à l'entrée en vigueur de la loi nationale, que la procédure en manquement vise à accélérer.",
+        "La sanction financière éventuelle pèse sur l'État, non sur les entreprises ; celles-ci ont néanmoins intérêt à anticiper les exigences à venir.",
       ],
       institutionnel: [
         "La Commission démontre sa volonté de faire respecter les délais de transposition par la voie contentieuse.",
@@ -360,7 +356,7 @@ export const veilleItems: VeilleItem[] = [
       },
       {
         type: "paragraph",
-        text: "La juridiction autrichienne à l'origine du renvoi préjudiciel demandait si une demande d'accès unique — non répétée auprès du même responsable de traitement — pouvait être qualifiée d'« excessive » ou d'abusive au sens de l'article 12, paragraphe 5, du RGPD. Dans les faits, une personne s'était abonnée à plusieurs lettres d'information avant d'introduire rapidement des demandes d'accès suivies de réclamations indemnitaires.",
+        text: "La juridiction allemande à l'origine du renvoi préjudiciel (Amtsgericht Arnsberg) demandait si une première demande d'accès pouvait être qualifiée d'« excessive » ou d'abusive au sens de l'article 12, paragraphe 5, du RGPD. Dans les faits, une personne s'était inscrite à la lettre d'information de l'opticien Brillen Rottler et avait présenté une demande d'accès treize jours plus tard, puis réclamé une indemnisation ; l'entreprise soutenait qu'elle procédait ainsi de façon systématique auprès de nombreuses sociétés.",
       },
       {
         type: "paragraph",
@@ -405,20 +401,20 @@ export const veilleItems: VeilleItem[] = [
   },
   {
     slug: "eu-space-act-toujours-en-negociation",
-    titre: "EU Space Act : toujours en négociation, loin d'être adopté",
+    titre: "EU Space Act : le Parlement fixe son mandat, les trilogues en vue",
     resume:
-      "Contrairement à une idée reçue, l'EU Space Act n'est pas encore adopté : Conseil et Parlement européens restent divisés sur plusieurs points clés, sans date d'adoption fixée à ce stade.",
+      "L'EU Space Act n'est pas encore adopté. La commission ITRE du Parlement européen a adopté son rapport et un mandat de négociation le 19 novembre 2026, avec un texte nettement allégé par rapport à la proposition de la Commission ; les négociations avec le Conseil peuvent désormais s'ouvrir.",
     pointsCles: [
-      "Le Parlement européen n'a pas encore arrêté sa position en première lecture",
-      "Désaccords persistants sur la cybersécurité et l'accès au marché",
-      "Aucune date d'adoption fixée à ce stade",
+      "19 novembre 2026 : la commission ITRE adopte son rapport (72 voix pour, 1 contre, 2 abstentions) et un mandat de négociation",
+      "Le mandat doit encore être annoncé en séance plénière avant l'ouverture des trilogues",
+      "Le Conseil prépare un nouveau rapport d'étape pour le Conseil Compétitivité des 3 et 4 décembre 2026",
     ],
     domaine: "droit-spatial",
     categorie: "new-space",
     type: "Institution",
     date: "2026-10-07",
-    dateMiseAJour: "2026-10-07",
-    source: "Commission européenne",
+    dateMiseAJour: "2026-11-27",
+    source: "Parlement européen",
     tempsLecture: 6,
     aLaUne: true,
     chronologie: [
@@ -436,6 +432,18 @@ export const veilleItems: VeilleItem[] = [
         description:
           "Les délégations jugent le texte de compromis de la Présidence en bonne voie, tout en soulignant plusieurs points encore ouverts.",
       },
+      {
+        date: "2026-11-13",
+        titre: "Nouveau rapport d'étape du Conseil",
+        description:
+          "Préparé pour le Conseil Compétitivité (marché intérieur, industrie, recherche et espace) des 3 et 4 décembre 2026.",
+      },
+      {
+        date: "2026-11-19",
+        titre: "Vote de la commission ITRE du Parlement européen",
+        description:
+          "Rapport adopté par 72 voix pour, 1 contre et 2 abstentions ; mandat de négociation avec le Conseil voté à la même majorité.",
+      },
     ],
     contexteJuridique: [
       {
@@ -449,27 +457,35 @@ export const veilleItems: VeilleItem[] = [
     analyse: [
       {
         type: "paragraph",
-        text: "L'EU Space Act, projet de règlement destiné à harmoniser les régimes nationaux d'autorisation des activités spatiales au sein de l'Union, est toujours au milieu du processus législatif : il n'a pas été adopté.",
+        text: "L'EU Space Act, projet de règlement fondé sur l'article 114 TFUE et destiné à harmoniser les régimes nationaux d'autorisation des activités spatiales au sein de l'Union, est toujours au milieu du processus législatif : il n'a pas été adopté.",
       },
       {
         type: "heading",
-        text: "Conseil et Parlement encore loin d'un accord",
+        text: "Mise à jour du 27 novembre 2026 : le Parlement arrête son mandat",
       },
       {
         type: "paragraph",
-        text: "Le Parlement européen n'a pas encore arrêté sa position en première lecture. Au Conseil, un rapport d'étape publié en mai 2026 indique que le texte de compromis de la Présidence progresse dans la bonne direction, mais que plusieurs points restent ouverts — notamment les exigences de cybersécurité, l'accès au marché et le traitement des opérateurs de pays tiers.",
+        text: "Le 19 novembre 2026, la commission de l'industrie, de la recherche et de l'énergie (ITRE) du Parlement européen a adopté son rapport sur l'EU Space Act par 72 voix pour, 1 contre et 2 abstentions, et voté à la même majorité l'ouverture de négociations avec le Conseil. Ce mandat doit encore être annoncé en séance plénière, sans objection, avant que les trilogues puissent commencer. Le texte retenu s'écarte sensiblement de la proposition de la Commission : il allège notamment les exigences pesant sur les petites entreprises, les instituts de recherche et les universités.",
+      },
+      {
+        type: "heading",
+        text: "Au Conseil, des points encore ouverts",
+      },
+      {
+        type: "paragraph",
+        text: "Au Conseil, un rapport d'étape publié en mai 2026 indique que le texte de compromis de la Présidence progresse dans la bonne direction, mais que plusieurs points restent ouverts — notamment les exigences de cybersécurité, l'accès au marché et le traitement des opérateurs de pays tiers.",
       },
       {
         type: "callout",
         tone: "warning",
-        text: "Malgré son nom, l'EU Space Act n'est donc pas une actualité immédiate : tant que le Parlement et le Conseil n'ont pas chacun arrêté leur position, aucune date d'adoption ni d'entrée en application ne peut être annoncée avec certitude.",
+        text: "Le vote de la commission ITRE ne vaut pas adoption : il ouvre la phase de négociation interinstitutionnelle. Tant que Parlement et Conseil ne se sont pas accordés sur un texte commun, aucune date d'adoption ne peut être annoncée avec certitude.",
       },
       {
         type: "list",
         items: [
-          "Parlement : pas de position de première lecture arrêtée",
-          "Conseil : compromis en progrès, points ouverts sur cybersécurité et accès marché",
-          "Aucune date d'adoption fixée à ce stade",
+          "Parlement : rapport et mandat de négociation adoptés en commission ITRE (19 novembre 2026)",
+          "Conseil : compromis en progrès, points ouverts sur cybersécurité et accès au marché",
+          "Prochaine étape : trilogues, sans date d'adoption fixée à ce stade",
         ],
       },
       {
@@ -493,7 +509,7 @@ export const veilleItems: VeilleItem[] = [
     impact: {
       juridique: [
         "Aucune obligation nouvelle ne s'impose encore aux opérateurs spatiaux européens à ce titre.",
-        "Le calendrier d'adoption reste incertain et dépend de la capacité des colégislateurs à converger sur la cybersécurité et l'accès au marché.",
+        "Le calendrier d'adoption dépend désormais des trilogues, où Parlement et Conseil devront concilier un texte parlementaire allégé et les points encore ouverts au Conseil (cybersécurité, accès au marché, opérateurs de pays tiers).",
       ],
       institutionnel: [
         "La Commission affirme vouloir maintenir les grands équilibres du texte initial tout en accompagnant les travaux du Parlement et des États membres.",
@@ -505,6 +521,12 @@ export const veilleItems: VeilleItem[] = [
         titre: "EU Space Act",
         organisme: "Commission européenne — Défense, Industrie et Espace",
         url: "https://defence-industry-space.ec.europa.eu/eu-space-act_en",
+      },
+      {
+        type: "Site officiel",
+        titre: "EU space law — Legislative Train Schedule",
+        organisme: "Parlement européen",
+        url: "https://www.europarl.europa.eu/legislative-train/theme-a-europe-fit-for-the-digital-age/file-eu-space-law",
       },
     ],
   },
@@ -555,7 +577,7 @@ export const veilleItems: VeilleItem[] = [
       },
       {
         type: "paragraph",
-        text: "Le Comité a élu Teodoro Valente, président de l'Agence spatiale italienne (ASI), à sa présidence pour le mandat 2026-2027 — il succède au Marocain Rafiq Akram. Le COPUOS réunit 110 États membres et se réunit chaque année pour traiter de la préservation de l'espace à des fins pacifiques, des débris spatiaux et des questions de droit spatial en général.",
+        text: "Le Comité a élu Teodoro Valente, président de l'Agence spatiale italienne (ASI), à sa présidence pour le mandat 2026-2027 — il succède au Marocain Rafiq Akram. Le COPUOS compte 110 États membres depuis l'admission de six nouveaux membres à l'ouverture de la session, dont la Côte d'Ivoire. Il se réunit chaque année pour traiter de la préservation de l'espace à des fins pacifiques, des débris spatiaux et des questions de droit spatial en général.",
       },
       {
         type: "list",
@@ -568,7 +590,7 @@ export const veilleItems: VeilleItem[] = [
       {
         type: "callout",
         tone: "info",
-        text: "Le COPUOS fonctionne par consensus et adopte des principes non contraignants : ses travaux orientent les pratiques étatiques sans créer d'obligations de droit international au sens classique.",
+        text: "Le COPUOS fonctionne par consensus. Il a élaboré les cinq traités des Nations unies sur l'espace (1967-1979), mais ses travaux récents prennent surtout la forme de lignes directrices et de principes non contraignants, qui orientent la pratique des États sans créer de nouvelles obligations conventionnelles.",
       },
     ],
     impact: {
@@ -590,15 +612,15 @@ export const veilleItems: VeilleItem[] = [
     slug: "artemis-accords-76-signataires",
     titre: "Les Accords Artemis dépassent les 75 signataires",
     resume:
-      "Porté par plusieurs vagues d'adhésions en 2026, le nombre de pays signataires des Accords Artemis a franchi le seuil des 75, confirmant la montée en puissance de ce cadre bilatéral non contraignant.",
+      "Porté par plusieurs vagues d'adhésions en 2026, le nombre de pays signataires des Accords Artemis a franchi le seuil des 75, confirmant la montée en puissance de ce cadre non contraignant porté par les États-Unis.",
     pointsCles: [
       "Plus de 75 pays signataires courant 2026",
       "17 nouveaux signataires au cours de la seule année 2026",
-      "Cadre bilatéral et non contraignant, distinct d'un traité international",
+      "Engagement politique non contraignant, distinct d'un traité international",
     ],
     domaine: "droit-spatial",
     categorie: "traites-spatiaux",
-    type: "Convention",
+    type: "Institution",
     date: "2026-09-25",
     dateMiseAJour: "2026-09-25",
     source: "NASA",
@@ -642,7 +664,7 @@ export const veilleItems: VeilleItem[] = [
         url: "https://www.unoosa.org/oosa/fr/ourwork/spacelaw/treaties/outerspacetreaty.html",
       },
       {
-        type: "Convention",
+        type: "Déclaration",
         titre: "Accords Artemis",
         citation: "Principes de coopération lunaire, 2020",
         organisme: "NASA",
@@ -668,12 +690,12 @@ export const veilleItems: VeilleItem[] = [
       },
       {
         type: "paragraph",
-        text: "Cette croissance illustre la montée en puissance d'un cadre bilatéral et volontaire porté par les États-Unis, en parallèle des discussions multilatérales plus lentes menées au sein du COPUOS pour élaborer un régime applicable aux ressources spatiales.",
+        text: "Cette croissance illustre la montée en puissance d'un cadre volontaire et non contraignant porté par les États-Unis, en parallèle des discussions multilatérales plus lentes menées au sein du COPUOS pour élaborer un régime applicable aux ressources spatiales.",
       },
     ],
     impact: {
       institutionnel: [
-        "Le cadre bilatéral porté par la NASA gagne en légitimité face à la lenteur relative des négociations multilatérales au COPUOS.",
+        "Le cadre porté par la NASA gagne en légitimité face à la lenteur relative des négociations multilatérales au COPUOS.",
       ],
       juridique: [
         "Les nouveaux signataires s'engagent politiquement sans modifier leurs obligations issues du Traité de l'espace de 1967.",
@@ -705,11 +727,11 @@ export const veilleItems: VeilleItem[] = [
     titre:
       "La CNIL consacre la moitié de ses contrôles 2026 à la cybersécurité",
     resume:
-      "Dans son rapport annuel, la CNIL annonce que la moitié de ses contrôles et actions répressives de l'année sera consacrée aux manquements en matière de cybersécurité.",
+      "Dans son rapport annuel 2025, publié le 18 mai 2026, la CNIL annonce que la moitié de ses contrôles et actions répressives de l'année sera consacrée aux manquements en matière de cybersécurité.",
     pointsCles: [
       "50 % des contrôles et sanctions 2026 ciblant la cybersécurité",
       "Rôle renforcé de la CNIL dans la régulation de l'intelligence artificielle",
-      "Priorité annoncée dans le rapport annuel du 18 mai 2026",
+      "Priorité annoncée dans le rapport annuel 2025, publié le 18 mai 2026 (contre environ 30 % en 2025)",
     ],
     domaine: "droit-numerique",
     categorie: "protection-donnees",
@@ -721,7 +743,7 @@ export const veilleItems: VeilleItem[] = [
     chronologie: [
       {
         date: "2026-05-18",
-        titre: "Publication du rapport annuel de la CNIL",
+        titre: "Publication du rapport annuel 2025 de la CNIL",
       },
     ],
     contexteJuridique: [
@@ -736,7 +758,7 @@ export const veilleItems: VeilleItem[] = [
     analyse: [
       {
         type: "paragraph",
-        text: "Dans son rapport annuel publié le 18 mai 2026, la Commission nationale de l'informatique et des libertés (CNIL) annonce consacrer la moitié de ses contrôles et actions répressives de l'année aux manquements en matière de cybersécurité.",
+        text: "Dans son rapport annuel 2025, publié le 18 mai 2026, la Commission nationale de l'informatique et des libertés (CNIL) annonce consacrer la moitié de ses contrôles et actions répressives de l'année aux manquements en matière de cybersécurité.",
       },
       {
         type: "paragraph",
@@ -814,7 +836,7 @@ export const veilleItems: VeilleItem[] = [
         date: "2026-08-05",
         titre: "L'étage supérieur d'une fusée Falcon-9 s'écrase sur la Lune",
         description:
-          "Relance le débat sur le « dommage spatial environnemental », non couvert explicitement par le traité de 1967.",
+          "Relance le débat sur le « dommage spatial environnemental », que le traité de 1967 n'aborde qu'indirectement (article IX).",
       },
       {
         date: "2026-09-25",
@@ -833,7 +855,7 @@ export const veilleItems: VeilleItem[] = [
         url: "https://www.unoosa.org/oosa/fr/ourwork/spacelaw/treaties/outerspacetreaty.html",
       },
       {
-        type: "Convention",
+        type: "Déclaration",
         titre: "Accords Artemis",
         citation: "Principes de coopération lunaire, 2020",
         organisme: "NASA",
@@ -848,12 +870,12 @@ export const veilleItems: VeilleItem[] = [
       },
       {
         type: "paragraph",
-        text: "Le 5 août 2026, l'étage supérieur d'une fusée Falcon-9 (SpaceX) s'est écrasé sur la Lune, relançant le débat sur le « dommage spatial environnemental » : le traité de 1967 ne couvre pas explicitement ce cas de figure.",
+        text: "Le 5 août 2026, l'étage supérieur d'une fusée Falcon-9 (SpaceX) s'est écrasé sur la Lune, relançant le débat sur le « dommage spatial environnemental » : en dehors de l'obligation d'éviter les contaminations nuisibles (article IX), le traité de 1967 ne traite pas explicitement de ce cas de figure.",
       },
       {
         type: "callout",
         tone: "info",
-        text: "Aucune avancée formelle de codification n'a été enregistrée en 2026 sur ce terrain : le traité de 1967 reste le seul socle contraignant.",
+        text: "Aucune avancée formelle de codification n'a été enregistrée en 2026 sur ce terrain : le socle contraignant reste celui des traités des Nations unies (Traité de l'espace, Convention sur la responsabilité, Convention sur l'immatriculation…).",
       },
       { type: "heading", text: "Débris et durabilité spatiale" },
       {
@@ -890,7 +912,7 @@ export const veilleItems: VeilleItem[] = [
       { type: "heading", text: "Exploitation des ressources spatiales" },
       {
         type: "paragraph",
-        text: "Le débat juridique sur l'appropriation des ressources spatiales se poursuit : plusieurs lectures estiment qu'aucune interdiction explicite ne s'y oppose tant que l'accès à l'espace reste libre au sens de l'article II du traité de 1967, une lecture que plusieurs États contestent. Le groupe de travail de l'ONU sur ce sujet a publié des versions révisées de ses principes recommandés entre février et avril 2026.",
+        text: "Le débat juridique sur l'appropriation des ressources spatiales se poursuit : plusieurs lectures estiment que l'interdiction d'appropriation nationale de l'article II du traité de 1967 ne vise pas les ressources extraites, une lecture que plusieurs États contestent. Le groupe de travail de l'ONU sur ce sujet a publié des versions révisées de ses principes recommandés entre février et avril 2026.",
       },
       {
         type: "paragraph",
@@ -905,7 +927,7 @@ export const veilleItems: VeilleItem[] = [
     impact: {
       juridique: [
         "Aucune norme internationale nouvelle n'a été adoptée sur la gestion des débris ou l'exploitation des ressources spatiales au cours du trimestre.",
-        "Le droit national continue de combler le vide laissé par l'absence de consensus multilatéral (Accords Artemis, lois américaine et japonaise).",
+        "Les législations nationales (États-Unis, Luxembourg, Japon) et les Accords Artemis continuent de combler le vide laissé par l'absence de consensus multilatéral.",
       ],
       institutionnel: [
         "La présidence italienne du COPUOS oriente l'agenda des deux prochaines sessions annuelles.",
@@ -969,7 +991,7 @@ export const veilleItems: VeilleItem[] = [
       },
       {
         date: "2026-02-12",
-        titre: "Avis conjoint du CEPD et du CEPD/EDPS sur le Digital Omnibus",
+        titre: "Avis conjoint de l'EDPB et de l'EDPS sur le Digital Omnibus",
       },
       {
         date: "2026-03-19",
@@ -1023,7 +1045,7 @@ export const veilleItems: VeilleItem[] = [
       { type: "heading", text: "Intelligence artificielle (AI Act)" },
       {
         type: "paragraph",
-        text: "La majorité des dispositions de l'AI Act est applicable depuis le 2 août 2026, dont les obligations de transparence (article 50) et le régime de sanctions. Le règlement (UE) 2026/1744, adopté le 8 juillet et entré en vigueur le 27 juillet 2026, reporte de seize mois les obligations « haut risque » de l'annexe III (recrutement, scoring de crédit, éducation, biométrie) au 2 décembre 2027, et celles de l'annexe II au 2 août 2028.",
+        text: "La majorité des dispositions de l'AI Act est applicable depuis le 2 août 2026, dont les obligations de transparence (article 50) et le régime de sanctions. Le règlement (UE) 2026/1744, adopté le 8 juillet et entré en vigueur le 27 juillet 2026, reporte de seize mois les obligations « haut risque » de l'annexe III (recrutement, scoring de crédit, éducation, biométrie) au 2 décembre 2027, et celles des systèmes relevant de l'annexe I (produits soumis à la législation d'harmonisation de l'Union) au 2 août 2028.",
       },
       {
         type: "paragraph",
@@ -1032,7 +1054,7 @@ export const veilleItems: VeilleItem[] = [
       {
         type: "callout",
         tone: "warning",
-        text: "Le calendrier de l'AI Act devient mouvant : un deuxième report en cours d'année impose une veille active sur les prochaines échéances.",
+        text: "Le calendrier de l'AI Act devient mouvant : ce report, intervenu quelques jours avant l'échéance initiale, impose une veille active sur les prochaines dates.",
       },
       { type: "heading", text: "Protection des données personnelles (RGPD)" },
       {
@@ -1045,7 +1067,7 @@ export const veilleItems: VeilleItem[] = [
       },
       {
         type: "paragraph",
-        text: "La Commission a publié le 19 novembre 2025 deux propositions distinctes dites « Digital Omnibus » : l'une modifiant le RGPD, la directive ePrivacy, NIS 2 et le Data Act, l'autre ajustant l'AI Act. Le volet RGPD/ePrivacy reste en négociation — les sources disponibles ne s'accordent pas sur son état exact d'avancement en trilogue. Le CEPD et le CEPD/EDPS ont publié un avis conjoint (12 février 2026) saluant l'objectif de simplification tout en pointant des risques, notamment autour de la redéfinition de la notion de donnée personnelle.",
+        text: "La Commission a publié le 19 novembre 2025 deux propositions distinctes dites « Digital Omnibus » : l'une modifiant le RGPD, la directive ePrivacy, NIS 2 et le Data Act, l'autre ajustant l'AI Act. Le volet RGPD/ePrivacy reste en négociation — les sources disponibles ne s'accordent pas sur son état exact d'avancement en trilogue. Le Comité européen de la protection des données (EDPB) et le Contrôleur européen de la protection des données (EDPS) ont publié un avis conjoint (12 février 2026) saluant l'objectif de simplification tout en pointant des risques, notamment autour de la redéfinition de la notion de donnée personnelle.",
       },
       {
         type: "callout",
@@ -1062,7 +1084,7 @@ export const veilleItems: VeilleItem[] = [
         items: [
           "Sanctions prévues par la directive : jusqu'à 10 M€ ou 2 % du chiffre d'affaires mondial pour les entités essentielles",
           "7 M€ ou 1,4 % du chiffre d'affaires mondial pour les entités importantes",
-          "Les obligations de fond sont contraignantes depuis octobre 2024, indépendamment du retard de transposition",
+          "Ces sanctions ne s'appliqueront aux entités qu'une fois la loi nationale de transposition en vigueur",
         ],
       },
       {
@@ -1102,7 +1124,7 @@ export const veilleItems: VeilleItem[] = [
       ],
       pratique: [
         "Les fournisseurs de systèmes d'IA à haut risque de l'annexe III gagnent seize mois de délai supplémentaire.",
-        "Les entités françaises, irlandaises, espagnoles et néerlandaises restent soumises aux obligations NIS 2 malgré l'absence de loi de transposition complète.",
+        "Dans les quatre États concernés, les entités visées par NIS 2 restent soumises au régime national existant jusqu'à l'entrée en vigueur de la loi de transposition.",
       ],
     },
     referencesOfficielles: [

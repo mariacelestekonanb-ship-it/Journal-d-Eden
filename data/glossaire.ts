@@ -4,7 +4,7 @@ export const glossaireTermes: GlossaireTerme[] = [
   {
     terme: "Accords Artemis",
     definition:
-      "Ensemble de principes bilatéraux non contraignants portés par les États-Unis pour encadrer la coopération civile dans l'exploration lunaire et spatiale.",
+      "Déclaration de principes non contraignante, portée par les États-Unis et signée par chaque État qui y adhère, pour encadrer la coopération civile dans l'exploration lunaire et spatiale.",
     theme: "droit-spatial",
     lettre: "A",
     voirAussi: ["Traité de l'espace"],
